@@ -8,7 +8,9 @@
 
 **本地审查不消耗模型词元（Token）。**
 
-[免安装体验](https://okkwang-crypto.github.io/point-to-ai/) · [挑战 4 像素找错题](https://okkwang-crypto.github.io/point-to-ai/4px.html#zh) · [下载浏览器扩展](https://github.com/OkkWang-crypto/point-to-ai/releases/download/v2.0/Point-to-AI-V2.0-Chrome.zip) · [English](README.md)
+**[前往 Chrome 网上应用店安装](https://chromewebstore.google.com/detail/point-to-ai/hgohppepleoiifodcdpohemobijkjfgd)** · [免安装体验 V2.0](https://okkwang-crypto.github.io/point-to-ai/) · [挑战 4 像素找错题](https://okkwang-crypto.github.io/point-to-ai/4px.html#zh) · [English](README.md)
+
+本仓库的源码和在线演示为 V2.0，商店提供的版本以商品页为准。
 
 [![7 个按钮一样高，其中两个文字偏上 4 像素。动图根据真实测试样例绘制。](docs/assets/four-pixels.gif)](https://okkwang-crypto.github.io/point-to-ai/4px.html#zh)
 
@@ -43,10 +45,11 @@ Point to AI 把两个按钮的上下内边距归成一组。选择上下各 8 �
 
 ## 在自己的网页上试一次
 
-1. [下载扩展压缩包](https://github.com/OkkWang-crypto/point-to-ai/releases/download/v2.0/Point-to-AI-V2.0-Chrome.zip)并解压。
-2. 在浏览器打开 `chrome://extensions`，开启「开发者模式」，点击「加载已解压的扩展程序」，选择直接包含 `manifest.json` 的目录。
-3. 打开普通网页，点击 Point to AI 图标，在当前标签页启用工具。
-4. 进入「设计审查」，框选一组组件，审查当前选区。预览建议值或输入自定义值，点「添加到修改意见」，再到「修改意见」复制指令。
+1. 在电脑上用 Chrome 打开 [Point to AI 商店页](https://chromewebstore.google.com/detail/point-to-ai/hgohppepleoiifodcdpohemobijkjfgd)，点击「添加至 Chrome」，确认「添加扩展程序」。
+2. 打开一个普通网页，在浏览器的「扩展程序」菜单中选择 Point to AI，在当前标签页启用。
+3. 点选要修改的元素，写下修改意见，复制生成的指令。
+
+**想试试一键审查？** 打开 [V2.0 在线演示](https://okkwang-crypto.github.io/point-to-ai/)，进入「设计审查」，框选一组组件并审查选区。预览建议值或输入自定义值，点「添加到修改意见」，再到「修改意见」复制指令。
 
 将指令粘贴给能访问项目的编程助手。插件负责在页面上预览，编程助手负责改代码。合并前请检查代码差异和实际页面。
 
@@ -74,6 +77,6 @@ python3 src/v2/verify.py
 node evals/check-standalone.mjs Point-to-AI-V2.0.html
 ```
 
-构建完成后加载扩展目录 `Point-to-AI-V2.0-Chrome/`，或直接打开 `Point-to-AI-V2.0.html`。[测试证据](docs/tests.md) · [工程说明](src/v2/README.md) · [许可说明](NOTICE.md)
+构建完成后，在本地打开 `Point-to-AI-V2.0.html` 查看效果。[测试证据](docs/tests.md) · [工程说明](src/v2/README.md) · [许可说明](NOTICE.md)
 
 如果遇到本该归组却被拆开，或原本有意区分却被建议统一的组件，欢迎[提交一个脱敏样例](https://github.com/OkkWang-crypto/point-to-ai/issues/new/choose)。想下次审查时快速找到这个工具，可以为仓库点星。

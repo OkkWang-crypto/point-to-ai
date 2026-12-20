@@ -6,7 +6,9 @@ Give AI-generated UI a handcrafted finish. Review a page in one click, group sim
 
 **Local design review uses zero model tokens.**
 
-[Try the live demo](https://okkwang-crypto.github.io/point-to-ai/) · [Spot the 4px bug](https://okkwang-crypto.github.io/point-to-ai/4px.html#en) · [Download for Chrome](https://github.com/OkkWang-crypto/point-to-ai/releases/download/v2.0/Point-to-AI-V2.0-Chrome.zip) · [简体中文](README.zh-CN.md)
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/point-to-ai/hgohppepleoiifodcdpohemobijkjfgd)** · [Try the V2.0 demo](https://okkwang-crypto.github.io/point-to-ai/) · [Spot the 4px bug](https://okkwang-crypto.github.io/point-to-ai/4px.html#en) · [简体中文](README.zh-CN.md)
+
+This repository and demo show V2.0. The version available in the Chrome Web Store may differ.
 
 [![Seven buttons are 38px tall. Two labels sit 4px too high. See the padding change from 4/12 to 8/8. Illustration based on the V2.0 test.](docs/assets/four-pixels.gif)](https://okkwang-crypto.github.io/point-to-ai/4px.html#en)
 
@@ -41,10 +43,11 @@ A precise handoff can save tokens when it prevents clarification and regeneratio
 
 ## Try it on your page
 
-1. [Download the Chrome ZIP](https://github.com/OkkWang-crypto/point-to-ai/releases/download/v2.0/Point-to-AI-V2.0-Chrome.zip) and unpack it.
-2. Open `chrome://extensions`, turn on **Developer mode**, choose **Load unpacked**, and select the folder containing `manifest.json`.
-3. Open a normal web page. Click the Point to AI extension icon and enable it for that tab.
-4. In **Design review**, drag around a group of components. Review the selection, preview a value and choose **Add to changes**. Open **Changes** and click **Copy instructions**.
+1. Open [Point to AI in the Chrome Web Store](https://chromewebstore.google.com/detail/point-to-ai/hgohppepleoiifodcdpohemobijkjfgd) on desktop Chrome and select **Add to Chrome**. Confirm with **Add extension**.
+2. Open a regular webpage. Select **Extensions → Point to AI** and enable it for that tab.
+3. Select an element and describe your edit. Copy the instructions for your coding agent.
+
+**Try design review in the [V2.0 demo](https://okkwang-crypto.github.io/point-to-ai/)**. In **Design review**, drag around a group of components. Review the selection, preview a value and choose **Add to changes**. Open **Changes** and click **Copy instructions**.
 
 Paste the result into a coding agent with access to your project. Check its diff. Point to AI previews changes on the page. Your agent handles the source code.
 
@@ -79,6 +82,6 @@ python3 src/v2/verify.py
 node evals/check-standalone.mjs Point-to-AI-V2.0.html
 ```
 
-Load `Point-to-AI-V2.0-Chrome/` or open `Point-to-AI-V2.0.html` locally. [Test evidence and reproduction steps](docs/tests.md) · [Engineering notes in Chinese](src/v2/README.md) · [Licensing notes](NOTICE.md)
+To check the local build, open `Point-to-AI-V2.0.html` in your browser. [Test evidence and reproduction steps](docs/tests.md) · [Engineering notes in Chinese](src/v2/README.md) · [Licensing notes](NOTICE.md)
 
 **Found a case we missed?** [Share a small, anonymized example](https://github.com/OkkWang-crypto/point-to-ai/issues/new/choose) where two components should match, or where the tool suggested a change you would reject. Star this repo if you want to find it again for your next UI review.

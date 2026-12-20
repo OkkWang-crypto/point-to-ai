@@ -2,6 +2,8 @@
 
 此工程以最后一版含四步引导的 `Point-to-AI-V092.html` 为只读输入。扩展、独立预览和回归测试使用同一套产品逻辑。扩展不注入预览页中的样例网页和语言条。
 
+安装扩展请前往 [Chrome 网上应用店](https://chromewebstore.google.com/detail/point-to-ai/hgohppepleoiifodcdpohemobijkjfgd)。以下步骤供开发者复现构建和运行测试。
+
 ## 构建
 
 在解压后的工程根目录运行下列命令。构建只需要 Python 3.10 以上和标准库。JavaScript 检查需要 Node.js，本次使用 Node.js 24。
@@ -14,7 +16,7 @@ node evals/check-standalone.mjs Point-to-AI-V2.0.html
 
 构建输出位置如下。
 
-- `Point-to-AI-V2.0-Chrome.zip` 为唯一上传包，根目录含 Manifest V3。只解压自测时，Chrome 扩展程序的开发者模式可加载 `Point-to-AI-V2.0-Chrome` 目录。
+- `Point-to-AI-V2.0-Chrome.zip` 是本地构建生成的商店提交文件，根目录含 Manifest V3。
 - `Point-to-AI-V2.0.html` 为带样例数据的独立预览。
 - `Point-to-AI-V2.0-Source.zip` 可通过 `python3 src/v2/distribute.py source` 另行生成。
 
