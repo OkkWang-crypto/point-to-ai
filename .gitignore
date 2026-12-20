@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crx
+*.zip
+/Point-to-AI-V2.0-Chrome/
+/Point-to-AI-V2.0.html
+/Release-V2.0/
+/evals/v2/results/
+/evals/v2/work/
