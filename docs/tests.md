@@ -8,7 +8,7 @@ These are excerpts from the recorded local V2.0 release run on macOS with Chrome
 | Local review rules | 232 of 232 labeled cases passed. The set contains 178 custom examples and 18 each for Bootstrap, Bulma and Element Plus. | [Counts](evidence/rules-excerpt.json) · [Test](../evals/v2/rules.mjs) · [Build IDs](evidence/rules.status.json) |
 | Sample review journey | Drag selection, preview, save, reload, clipboard, Markdown and navigation in the exported HTML were exercised on a sample page. | [Report](evidence/journey-excerpt.json) · [Test](../evals/v2/journey.mjs) · [Build IDs](evidence/journey.status.json) |
 
-The button case is named `multi`. Each button uses a 20px line and two 1px borders. Both 8 + 8 and 4 + 12 give a 38px box. Moving 4px of padding from below the text to above it shifts the label down 4px. The [interactive illustration](4px.html) uses short English labels and horizontal layout. The actual regression fixture has Chinese labels in a vertical grid. The [dashboard demo](index.html) is the standalone build.
+The button case is named `multi`. Each button uses a 20px line and two 1px borders. Both 8 + 8 and 4 + 12 give a 38px box. Moving 4px of padding from below the text to above it shifts the label down 4px. The [interactive illustration](4px.html) uses short English labels and horizontal layout. The actual regression fixture has Chinese labels in a vertical grid. The [hosted demo](index.html) uses the V2.0 review tools on a fictional homeware store. The [challenge](4px.html#en) starts with this button example and includes nine additional interactive exercises. Only the first exercise illustrates the recorded button regression.
 
 ## What “one click” and “zero model tokens” cover
 
@@ -27,4 +27,4 @@ npm run check
 node evals/v2/run.mjs hierarchy rules journey
 ```
 
-Run `npm test` for the full suite. Inspect `evals/v2/results/` after the run. The `docs/index.html` snapshot is a copy of the standalone release. Refresh it only after validating a new build. Keep the verified `Point-to-AI-V092.html` build input unchanged.
+Run `npm test` for the full suite. Inspect `evals/v2/results/` after the run. The hosted `docs/index.html` has its own retail page, layout and translations. Preserve those when updating the embedded review tools. Avoid overwriting it with the standalone test fixture. Keep the verified `Point-to-AI-V092.html` build input unchanged.

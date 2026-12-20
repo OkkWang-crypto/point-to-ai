@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="356" viewBox="0 0 1080 356" font-family="system-ui, sans-serif">
+<title>示意图 · 选中导出订单，将修改意见连同定位信息一起复制给 AI</title>
+<rect x="0" y="0" width="1080" height="356" fill="#eff0f5" rx="24" stroke="none"/>
+<rect x="24" y="24" width="656" height="308" fill="white" rx="16" stroke="#e1e2e9"/>
+<g transform="translate(60 60) rotate(-35)" fill="none" stroke="#ed5722" stroke-width="4"><ellipse cx="-4" rx="8" ry="12"/><ellipse cx="4" rx="8" ry="12"/></g>
+<text x="85" y="67" font-size="22" font-weight="800" fill="#1c2029" text-anchor="start">ORBI</text><text x="148" y="66" font-size="14" font-weight="500" fill="#777987" text-anchor="start">演示店铺</text>
+<text x="654" y="65" font-size="14" font-weight="500" fill="#777987" text-anchor="end">06/01 – 06/14</text>
+<path d="M24 92H680" stroke="#eee"/>
+<text x="48" y="149" font-size="22" font-weight="700" fill="#1c2029" text-anchor="start">订单概览</text>
+<rect x="252" y="118" width="126" height="42" fill="#fff" rx="8" stroke="#dcdee6"/><text x="315" y="145" font-size="15" font-weight="550" fill="#202127" text-anchor="middle">导入订单</text><rect x="390" y="118" width="126" height="42" fill="#f1efff" rx="8" stroke="#6844ea"/><text x="453" y="145" font-size="15" font-weight="550" fill="#6844ea" text-anchor="middle">导出订单</text><rect x="528" y="118" width="126" height="42" fill="#202127" rx="8" stroke="#dcdee6"/><text x="591" y="145" font-size="15" font-weight="550" fill="white" text-anchor="middle">＋ 新建订单</text>
+<rect x="48" y="192" width="144" height="114" fill="#fff" rx="12" stroke="#e4e5eb"/><text x="64" y="224" font-size="15" font-weight="500" fill="#777987" text-anchor="start">总订单</text><text x="64" y="269" font-size="26" font-weight="700" fill="#1c2029" text-anchor="start">1,280</text><path transform="translate(131,251)" d="M0 21l10-9 7 3 9-11 8 6 9-3 6-7" fill="none" stroke="#ed5828" stroke-width="2"/>
+<rect x="202" y="192" width="144" height="114" fill="#fff" rx="12" stroke="#e4e5eb"/><text x="218" y="224" font-size="15" font-weight="500" fill="#777987" text-anchor="start">待发货</text><text x="218" y="269" font-size="26" font-weight="700" fill="#1c2029" text-anchor="start">168</text><path transform="translate(285,251)" d="M0 21l10-9 7 3 9-11 8 6 9-3 6-7" fill="none" stroke="#d99728" stroke-width="2"/>
+<rect x="356" y="192" width="144" height="114" fill="#fff" rx="12" stroke="#e4e5eb"/><text x="372" y="224" font-size="15" font-weight="500" fill="#777987" text-anchor="start">运输中</text><text x="372" y="269" font-size="26" font-weight="700" fill="#1c2029" text-anchor="start">276</text><path transform="translate(439,251)" d="M0 21l10-9 7 3 9-11 8 6 9-3 6-7" fill="none" stroke="#497ac7" stroke-width="2"/>
+<rect x="510" y="192" width="144" height="114" fill="#fff" rx="12" stroke="#e4e5eb"/><text x="526" y="224" font-size="15" font-weight="500" fill="#777987" text-anchor="start">已送达</text><text x="526" y="269" font-size="26" font-weight="700" fill="#1c2029" text-anchor="start">836</text><path transform="translate(593,251)" d="M0 21l10-9 7 3 9-11 8 6 9-3 6-7" fill="none" stroke="#128463" stroke-width="2"/>
+<rect x="385" y="113" width="136" height="52" rx="12" stroke="#6844ea" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<path d="M483 149l4 31 8-9 12 13 6-6-13-12 12-4z" fill="#251f36" stroke="#fff" stroke-width="2"/>
+<rect x="700" y="24" width="356" height="308" fill="#fff" rx="16" stroke="#e1e2e9"/><text x="724" y="68" font-size="24" font-weight="750" fill="#1c2029" text-anchor="start">Point to AI</text><rect x="985" y="49" width="46" height="25" fill="#6844ea" rx="14" stroke="none"/><circle cx="1018" cy="61.5" r="9" fill="white"/>
+<text x="724" y="114" font-size="17" font-weight="650" fill="#1c2029" text-anchor="start">修改意见</text><text x="1028" y="114" font-size="14" font-weight="500" fill="#777987" text-anchor="end">1 个目标</text>
+<rect x="722" y="133" width="312" height="103" fill="#f6f5fc" rx="10" stroke="none"/>
+<text x="738" y="161" font-size="15" font-weight="600" fill="#6844ea" text-anchor="start">导出订单 · 按钮</text>
+<text x="738" y="193" font-size="16" font-weight="550" fill="#1c2029" text-anchor="start">把这里改成「导出」。</text>
+<text x="738" y="216" font-size="16" font-weight="550" fill="#1c2029" text-anchor="start">保留图标和按钮样式。</text>
+<rect x="722" y="258" width="312" height="48" fill="#202127" rx="24" stroke="none"/>
+<text x="878" y="288" font-size="16" font-weight="600" fill="white" text-anchor="middle">复制指令</text>
+</svg>

@@ -8,7 +8,7 @@ Point to AI is a Chrome extension that turns clicks on a live webpage into preci
 
 **[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/point-to-ai/hgohppepleoiifodcdpohemobijkjfgd)** · [Try V2.0 in your browser](https://okkwang-crypto.github.io/point-to-ai/) · [简体中文](README.zh-CN.md)
 
-[![The middle button is selected. The note asks for a new label and keeps the existing style. Copy instructions sends the assembled text to your clipboard.](docs/assets/annotation-en.png)](https://okkwang-crypto.github.io/point-to-ai/)
+[![Illustration of the selected Export orders button. The note asks for a new label and keeps the existing style. Copy instructions sends the assembled text to your clipboard.](docs/assets/orders-en.svg)](https://okkwang-crypto.github.io/point-to-ai/)
 
 **Spend fewer tokens explaining which element you mean.** Click it and let the extension collect the context.<br>
 **Make several requests in one pass.** Select the target for each edit, then copy the whole list into your AI chat.<br>
@@ -18,11 +18,11 @@ The source and interactive demo here show V2.0. Check the Chrome Web Store listi
 
 ## 01 · Cut the extra turns that cost you tokens
 
-Open the [sample dashboard](https://okkwang-crypto.github.io/point-to-ai/) and look for **In progress**. You'll find it twice. Once on a summary card at the top, and again on a task in the list below.
+Open the [sample dashboard](https://okkwang-crypto.github.io/point-to-ai/) and look for **To ship**. It appears on a summary card and in the order table. The store, products and orders are fictional.
 
-Say you want the card to read **Active**. You could type “Change In progress to Active.” If the agent changes both labels, your next few messages might look familiar.
+Say you want the card to read **Awaiting shipment**. You could type “Change To ship to Awaiting shipment.” If the agent changes both labels, your next few messages might look familiar.
 
-> “Keep the status in the task list.”<br>
+> “Keep the status in the order list.”<br>
 > “Leave the number and the card title alone.”<br>
 > “Can you undo the change to the filter logic?”
 
@@ -30,18 +30,18 @@ You came to change a label. Now you're explaining the layout and walking back a 
 
 **Try pointing first.** Open **Changes**, click the summary card and write this.
 
-> Change “In progress” to “Active” on this card only. Keep the count, the calculation behind it and the task list below unchanged.
+> Change “To ship” to “Awaiting shipment” on this card only. Keep the count, the calculation behind it and the order list below unchanged.
 
 You don't need the name of the component or a CSS selector. **The words “this card” now travel with the element you picked.**
 
 ### What does the model get from a single click?
 
-Look at the three buttons in the screenshot above. Select the middle one and type “Rename this button ‘Schedule.’ Keep its style.”
+Look at the three buttons in the illustration above. Select the middle one and type “Rename this button ‘Export.’ Keep its style.”
 
 | What the agent needs | What the copied instructions include |
 | --- | --- |
 | Which control? | A button in the top-right action group |
-| Which of the three? | Second of three, between **Create scene** and **Manage scenes** |
+| Which of the three? | Second of three, between **Import orders** and **New order** |
 | How can I find it? | A target identifier, a selector and a local HTML fragment containing the button and its surrounding structure |
 | What should change? | Your original request, including the instruction to preserve its styling |
 
@@ -54,14 +54,14 @@ An abridged example with the demo text translated into English. Runtime IDs, the
 {
   "scope": "single",
   "target": { "tag": "button" },
-  "request": "Rename this button ‘Schedule.’ Keep its style.",
+  "request": "Rename this button ‘Export.’ Keep its style.",
   "contextPositions": [
     {
       "at": 2,
       "of": 3,
       "container": "Top-right actions",
-      "before": "Create scene",
-      "after": "Manage scenes"
+      "before": "Import orders",
+      "after": "New order"
     }
   ]
 }
@@ -81,7 +81,7 @@ For a unique label and a trivial edit, a short prompt can be cheaper. The bigger
 
 ## 02 · Tell AI what to change on one element, a group or the whole page
 
-You notice a label while trying the navigation. Two cards should work as filters. Then you realize the form on the right must keep its draft when those filters change.
+You notice a long button label. Two cards could double as filters. Then you realize exports must respect those filters across pages.
 
 **Stay on the page while you think.** Add a note wherever you spot an issue. Point to AI assembles the saved requests under **Generated instructions**. Review them together before you switch back to your coding agent.
 
@@ -89,9 +89,9 @@ You notice a label while trying the navigation. Two cards should work as filters
 
 | What you select | What you ask the agent to do |
 | --- | --- |
-| **One element** · Click **Scheduled tasks** | Rename this button “Schedule.” Keep its style and open the same panel as before. |
-| **A group** · Click **In progress**, then Shift-click the **Needs clarification** card while the note is open | Clicking either card should filter the task list to that status. Click it again to clear the filter. Leave the other cards alone. |
-| **The page** · Choose **Add page note** | Apply filters without reloading the page. Preserve any unsaved text in the form on the right. |
+| **One element** · Click **Export orders** | Rename this button “Export.” Keep the icon, styling and export behavior. |
+| **A group** · Click **To ship**, then Shift-click the **In transit** card while the note is open | Clicking either card should filter the order list to that status. Click it again to clear the filter. Leave the other cards alone. |
+| **The page** · Choose **Add page note** | Apply filters without reloading the page. Preserve the date range and sort order. |
 
 Choose **Copy instructions** once. One note can apply to multiple elements, and multiple notes can coexist in the same request. The model gets a separate scope for each edit.
 
@@ -99,11 +99,11 @@ Choose **Copy instructions** once. One note can apply to multiple elements, and 
 
 #### Product managers · Put a rule on the action that triggers it
 
-Select **Save draft** and describe the exception.
+Select **Export orders** and describe the exception.
 
-> Allow saving without a scene name. Display “Untitled scene” in the list. Require a name only when I click Create. Preserve the existing duplicate-name check.
+> Export all matching orders across pages. Disable export when the current filter returns no orders.
 
-Two buttons share a form. The selected button and the exception tell the agent exactly where validation should differ.
+Exporting a page, a filtered set and the entire store are three different requests. Define the scope and the empty state together.
 
 #### Designers · Change one detail inside a component
 
@@ -115,7 +115,7 @@ When a note includes images, copying the instructions also saves a separate imag
 
 #### Developers · Keep a local change local
 
-Select **Filter** in the task list and call out the risk of editing a shared component.
+Select **Filter** in the order list and call out the risk of editing a shared component.
 
 > Show the active filter count on this button. Hide the count when all filters are cleared. Check whether the button is shared and keep the count off other instances.
 
@@ -147,7 +147,7 @@ Ask an agent to “make it look more polished” and you might get a new palette
 
 [![Two labels sit 4px too high in a row of seven equal-height buttons. Illustration based on a V2.0 test.](docs/assets/four-pixels.gif)](https://okkwang-crypto.github.io/point-to-ai/4px.html#en)
 
-[Take the 4px challenge](https://okkwang-crypto.github.io/point-to-ai/4px.html#en) · [Run design review on a sample page](https://okkwang-crypto.github.io/point-to-ai/)
+[Play all 10 UI challenges](https://okkwang-crypto.github.io/point-to-ai/4px.html#en) · [Run design review on a sample page](https://okkwang-crypto.github.io/point-to-ai/)
 
 In this V2.0 test, Point to AI grouped buttons four and five under one finding. Each had 4px of padding above the label and 12px below it.
 
@@ -159,12 +159,7 @@ Setting both sides to 8px moved the labels down exactly 4px. **The buttons staye
 2. **Preview.** Inspect the affected elements together. Choose **Use suggestions** to select eligible edits in a batch, or try individual values. Undo a preview and keep deliberate differences.
 3. **Approve.** Choose **Add to changes**. The confirmed edits include the target, property, original value and desired value. Copy them alongside your written requests. Unconfirmed previews stay out.
 
-<details>
-<summary>See the grouped design review panel</summary>
-
-<img src="docs/assets/audit-en.png" alt="Review panel showing related minimum-height and spacing suggestions" width="360">
-
-</details>
+**Try it on the [demo store](https://okkwang-crypto.github.io/point-to-ai/).** Open **Design review**, inspect the entire page and switch the 38px button height to 40px. The three top actions and the Filter button change together. Switch back to the original value to compare.
 
 In the [recorded workflow test](docs/evidence/journey-excerpt.json), a design adjustment and a written page note survived a reload. The copied instructions contained both.
 
@@ -175,8 +170,8 @@ That's the workflow I wanted when building Point to AI. When I can see the probl
 ## Try it with one button
 
 1. Open the [V2.0 demo](https://okkwang-crypto.github.io/point-to-ai/), switch the preview to English if needed, finish or skip the tour and open **Changes**.
-2. Click **Scheduled tasks** in the top right. Write “Rename this to Schedule. Keep the style.” Save the note.
-3. Expand the generated instructions. Look for **Create scene** and **Manage scenes**. You didn't type either of those clues.
+2. Select **Export orders** in the top right and choose **Add note**. Write “Rename this to Export. Keep the style.” Save the note.
+3. Expand the generated instructions. Look for **Import orders** and **New order**. You didn't type either of those clues.
 4. For your own project, [install from the Chrome Web Store](https://chromewebstore.google.com/detail/point-to-ai/hgohppepleoiifodcdpohemobijkjfgd), open a regular page and enable Point to AI from the Extensions menu.
 
 **Try pasting this line above your first set of instructions.**

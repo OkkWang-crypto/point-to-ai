@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Point to AI V2.0 · 设计审查</title>
+<title>Point to AI · ORBI 订单概览</title>
 <style>
 /* V1 frozen UI baseline. Do not redesign during engineering. */
 :root{
@@ -743,47 +743,135 @@ html[lang="de"] #demoPage,html[lang="fr"] #demoPage,html[lang="es"] #demoPage,ht
 @media(max-width:850px){#demoPage .topbar{flex-wrap:wrap}#demoPage .main-grid{grid-template-columns:minmax(0,1fr)}}
 
 </style>
+<style id="orbi-store">
+/* Fictional homeware store. The off-grid dimensions are deliberate review targets. */
+.app{padding:0;gap:0;grid-template-columns:minmax(0,1fr) 356px;background:#f6f6f5}
+.app>.browser{border:0;min-height:0;border-radius:0;background:#f6f6f5;box-shadow:none}
+#pageWrap{height:100dvh;min-height:0;background:#f6f6f5;container-type:inline-size;overflow:auto}
+#demoPage.page{--ink:#1d2022;--soft:#686e73;--edge:#e5e5e3;--orange:#e75421;color:var(--ink);font-size:14px;line-height:20px;letter-spacing:0;width:100%;padding:0;margin:0;min-height:100%;background:#f6f6f5;border:0;border-radius:0;box-shadow:none;font-variant-numeric:tabular-nums}
+#demoPage :is(h1,h2,h3,p){margin:0;letter-spacing:0}
+#demoPage .sh-nav,#demoPage .sh-line,#demoPage .sh-logo,#demoPage .sh-row,#demoPage .sh-date,#demoPage .actions{display:flex;align-items:center}
+#demoPage .sh-line,#demoPage .sh-nav{justify-content:space-between;gap:16px}
+#demoPage .sh-nav{height:64px;padding:0 max(32px,(100% - 1176px)/2);background:#fff;border-bottom:1px solid var(--edge)}
+#demoPage .sh-logo{gap:9px;font-weight:800;font-size:22px;letter-spacing:-1px}
+#demoPage .sh-logo small{font-weight:500;font-size:12px;letter-spacing:0;color:var(--soft);border-left:1px solid #ddd;padding-left:14px;margin-left:6px}
+#demoPage .sh-row{gap:8px}
+#demoPage .sh-date{color:var(--soft);font-size:12px;gap:8px}
+#demoPage .sh-content{max-width:1240px;margin:auto;padding:28px 32px 150px}
+#demoPage h1{font-size:26px;line-height:36px;font-weight:700}
+#demoPage h2{font-size:16px;line-height:24px;font-weight:650}
+#demoPage .actions{gap:10px}
+#demoPage .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 14px;font-size:14px;font-weight:500;height:38px;line-height:20px;background:white;border:1px solid #dedfdd;border-radius:8px;color:#232629;box-shadow:0 1px 2px #18191606}
+#demoPage .btn.primary{background:#202123;border-color:#202123;color:white;gap:5px}
+#demoPage .btn.secondary{padding-block:4px 12px}
+#demoPage .sh-top{flex-wrap:wrap;margin-bottom:20px}
+#demoPage .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 16px}
+#demoPage .sh-box,#demoPage .stats>.card{background:#fff;border:1px solid var(--edge);box-shadow:0 2px 4px #28261f03;border-radius:14px;min-width:0}
+#demoPage .stats>.card{padding:18px;min-height:118px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+#demoPage .stats>.card:nth-child(3){padding-inline-start:23px;border-radius:20px}
+#demoPage .stats h3{display:flex;align-items:center;gap:8px;font-size:14px;line-height:20px;color:#62666c;font-weight:500}
+#demoPage .stats h3 svg{flex:none}
+#demoPage .value{font-size:30px;line-height:36px;font-weight:650;letter-spacing:-.8px;margin:0;color:var(--ink)}
+#demoPage .sh-mini{width:min(44%,82px);height:32px;overflow:visible}
+#demoPage .sh-graphs{display:grid;grid-template-columns: minmax(0,1.9fr) minmax(246px,1fr);gap:16px;margin-bottom:16px}
+#demoPage .sh-box{padding:20px}
+#demoPage .sh-muted,#demoPage .sh-axis{font-size:12px;color:var(--soft)}
+#demoPage .sh-amount{display:flex;gap:12px;align-items:center;margin:8px 0 16px}
+#demoPage .sh-amount strong{font-size:26px;line-height:32px;letter-spacing:-.5px}
+#demoPage .sh-gain{color:#167254;background:#e8f6ef;padding:2px 8px;border-radius:6px;font-size:12px;font-weight:600}
+#demoPage .sh-plot{position:relative;margin-left:39px;height:110px}
+#demoPage .sh-y{position:absolute;right:calc(100% + 10px);height:calc(100% + 20px);top:-10px;display:flex;flex-direction:column;justify-content:space-between;text-align:right}
+#demoPage .sh-x{display:flex;justify-content:space-between;margin:8px 0 0 39px}
+#demoPage .sh-mix{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-evenly;gap:14px 20px;margin-top:16px}
+#demoPage .sh-pie{width:124px;height:124px;border-radius:50%;background:conic-gradient(#ef602b 0 59.6%,white 59.6% 60%,#303638 60% 89.6%,white 89.6% 90%,#d1d1cb 90% 99.6%,white 99.6%);display:grid;place-items:center;flex:none}
+#demoPage .sh-pie b{background:white;width:92px;height:92px;border-radius:50%;display:grid;place-items:center;font-size:24px}
+#demoPage .sh-key{display:grid;gap:6px;flex:1 0 142px;font-size:12px}
+#demoPage .sh-key .sh-line{gap:6px;line-height:20px}
+#demoPage .sh-key i,#demoPage .sh-pill:before{content:"";display:block;width:8px;height:8px;border-radius:50%;flex:none}
+#demoPage .sh-mix{min-height:184px}
+#demoPage .sh-orders{padding:0;overflow:hidden}
+#demoPage .sh-orders>div:first-child{padding:16px 20px}
+#demoPage .sh-table{border-collapse:collapse;text-align:left;width:100%;font-size:14px;white-space:nowrap}
+#demoPage :is(th,td){padding:12px 10px;font-weight:400}
+#demoPage th{font-size:12px;color:var(--soft);padding-block:8px;background:#f8f8f7}
+#demoPage td{border-top:1px solid #f0f0ed}
+#demoPage :is(th,td):first-child{padding-left:20px}
+#demoPage :is(th,td):last-child{padding-right:20px;text-align:right}
+#demoPage :is(th,td):nth-child(5){text-align:right;font-variant-numeric:tabular-nums}
+#demoPage td:nth-child(3),#demoPage td:nth-child(4){color:var(--soft);font-size:12px}
+#demoPage .sh-item{font-weight:550;gap:12px}
+#demoPage .sh-item svg{height:40px;width:40px;border-radius:8px}
+#demoPage .sh-pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;line-height:20px;padding:3px 10px;color:var(--status);background:var(--tint);border-radius:99px}
+#demoPage .sh-pill:before{width:6px;height:6px;background:currentColor}
+#demoPage tr:nth-child(4) .sh-pill{border-radius:6px}
+@container (max-width:955px){#demoPage .sh-content{padding:24px 20px 148px}#demoPage .sh-nav{padding:0 20px}#demoPage .stats>.card{padding:14px}#demoPage .sh-mini{width:36%}#demoPage .stats .sh-line{gap:6px}#demoPage .sh-table :nth-child(4):is(td,th){display:none}}
+@container (max-width:699px){#demoPage .stats{grid-template-columns:repeat(2,minmax(0,1fr))}#demoPage .sh-graphs{grid-template-columns:minmax(0,1fr)}#demoPage .sh-mix{min-height:auto}#demoPage .sh-key{gap:12px}#demoPage tr>:nth-child(3){display:none}#demoPage .actions{gap:8px}#demoPage .btn{padding-inline:10px}}
+@container (max-width:615px){#demoPage .sh-content{padding:20px 14px 140px}#demoPage .sh-nav{padding:0 14px}#demoPage .sh-date>span:first-of-type,#demoPage tr>:nth-child(2){display:none}#demoPage .sh-orders>div:first-child{padding:12px}#demoPage :is(td,th){padding-inline:5px;font-size:12px}#demoPage :is(td,th):first-child{padding-left:10px;white-space:normal}#demoPage :is(td,th):last-child{padding-right:10px}#demoPage .sh-item{gap:6px}#demoPage .sh-item svg{width:30px;height:30px;flex:none}#demoPage .stats{gap:10px}#demoPage .stats>.card{min-height:108px}#demoPage .value{font-size:26px}#demoPage .sh-pill{padding:3px 6px}#demoPage .sh-mix{gap:12px}#demoPage .sh-pie{width:100px;height:100px}#demoPage .sh-pie b{width:76px;height:76px}#demoPage .btn{font-size:12px;padding-inline:8px;gap:4px}#demoPage .btn:not(.primary) svg{display:none}}
+@media(max-width:900px){.app{grid-template-columns:1fr}}
+
+body .app{grid-template-columns:minmax(0,1fr);padding:0}
+.app>.browser{padding:0 var(--store-side,420px) 0 var(--store-rail,82px)}
+#demoPage .sh-content{padding-top:20px}
+#demoPage .sh-amount{margin:6px 0 14px}
+#demoPage .sh-mix{gap:8px 20px;margin-top:10px}
+#demoPage .sh-pie{width:106px;height:106px}
+#demoPage .sh-pie b{width:80px;height:80px}
+#demoPage .sh-key{gap:4px}
+#demoPage .sh-box{padding:16px 20px}
+#demoPage .sh-orders{padding:0}
+#demoPage .sh-orders>div:first-child{padding-block:12px}
+#demoPage .sh-nav{height:56px}
+#demoPage .sh-top{margin-bottom:16px}
+@container (max-width:955px){#demoPage .sh-graphs{grid-template-columns:minmax(0,1.95fr) minmax(224px,1fr)}#demoPage .stats>.card{padding-block:12px}#demoPage .sh-mix{margin-top:6px}#demoPage .sh-nav{padding-inline:14px}#demoPage .sh-content{padding-inline:14px}#demoPage .sh-box:not(.sh-orders){padding-inline:16px}#demoPage .stats>.card:nth-child(3){padding-inline-start:19px}}
+@container (max-width:699px){#demoPage .sh-graphs{grid-template-columns:minmax(0,1fr)}#demoPage .sh-mix{min-height:auto}#demoPage .sh-key{gap:10px}}
+@media(max-width:1060px){.app>.browser{padding-right:min(var(--store-side,420px),41vw);padding-left:var(--store-rail,78px)}}
+@media(max-width:870px){.app>.browser{padding:0 0 0 min(var(--store-rail,78px),70px)}}
+@media(max-width:540px){.app>.browser{padding:0}}
+
+@media(min-width:1061px) and (max-width:1255px){.app>.browser{padding-right:var(--store-side,410px)}}
+@media(min-width:871px) and (max-width:1060px){.app>.browser{padding-right:var(--store-side,410px)}}
+@media(min-width:1100px){#demoPage .sh-content{padding-bottom:120px}}
+</style>
 </head>
 <body>
 <div class="app">
 <section class="browser">
-  <div class="chrome"><div class="dots"><i></i><i></i><i></i></div><div class="address">https://prototype.local/scene-dashboard</div></div>
-  <div class="page-wrap" id="pageWrap">
-    <main class="page" id="demoPage" data-label="场景工作台页面" data-type="Page" data-review-id="rl-node-1">
-      <div class="topbar annotatable" data-label="页面顶部区域" data-type="Header Region" data-review-id="rl-node-2">
-        <div class="page-title annotatable" data-label="页面标题" data-type="Title" data-review-id="rl-node-3"><h1 data-review-id="rl-node-4">场景工作台</h1><p data-review-id="rl-node-5">创建场景、查看任务进度，并在一个页面中完成 AI 工作流配置。</p></div>
-        <div class="actions annotatable" data-label="右上角操作区" data-type="Action Group" data-review-id="rl-node-6">
-          <button class="btn primary annotatable" data-label="创建场景按钮" data-type="Button" data-review-id="rl-node-7" data-ptai-contract="demo" data-ptai-component="button" data-ptai-appearance="primary" data-ptai-size="md" data-ptai-density="normal"><svg class="rl-demo-icon" data-target-kind="icon" aria-label="添加图标" width="20" height="20" viewBox="0 0 20 20" fill="none" data-review-id="rl-node-8"><path d="M10 4.5v11M4.5 10h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" data-review-id="rl-node-9"/></svg><span class="rl-demo-label" data-review-id="rl-node-10" data-ptai-slot="label">创建场景</span></button>
-          <button class="btn secondary annotatable" data-label="定时任务按钮" data-type="Button" data-review-id="rl-node-11" data-ptai-contract="demo" data-ptai-component="button" data-ptai-appearance="secondary" data-ptai-size="md" data-ptai-density="normal">定时任务</button>
-          <button class="btn annotatable" data-label="场景维护按钮" data-type="Button" data-review-id="rl-node-12" data-ptai-contract="demo" data-ptai-component="button" data-ptai-appearance="tertiary" data-ptai-size="md" data-ptai-density="normal">场景维护</button>
-        </div>
-      </div>
-      <div class="stats annotatable" data-label="状态统计区域" data-type="Metric Group" data-review-id="rl-node-13">
-        <div class="card annotatable" data-label="全部任务卡片" data-type="Metric Card" data-review-id="rl-node-14" data-ptai-contract="demo" data-ptai-component="stat-card" data-ptai-layout="stacked" data-ptai-density="normal" data-ptai-trend="absent"><span class="tag" data-review-id="rl-node-15">全部任务</span><h3 data-review-id="rl-node-16" data-ptai-slot="title">当前总数</h3><div class="value" data-review-id="rl-node-17" data-ptai-slot="value">128</div></div>
-        <div class="card annotatable" data-label="进行中卡片" data-type="Metric Card" data-review-id="rl-node-18" data-ptai-contract="demo" data-ptai-component="stat-card" data-ptai-layout="stacked" data-ptai-density="normal" data-ptai-trend="absent"><span class="tag" data-review-id="rl-node-19">进行中</span><h3 data-review-id="rl-node-20" data-ptai-slot="title">运行中任务</h3><div class="value" data-review-id="rl-node-21" data-ptai-slot="value">46</div></div>
-        <div class="card annotatable" data-label="澄清中卡片" data-type="Metric Card" data-review-id="rl-node-22" data-ptai-contract="demo" data-ptai-component="stat-card" data-ptai-layout="stacked" data-ptai-density="normal" data-ptai-trend="absent"><span class="tag" data-review-id="rl-node-23">澄清中</span><h3 data-review-id="rl-node-24" data-ptai-slot="title">等待补充</h3><div class="value" data-review-id="rl-node-25" data-ptai-slot="value">19</div></div>
-        <div class="card annotatable" data-label="已完成卡片" data-type="Metric Card" data-review-id="rl-node-26" data-ptai-contract="demo" data-ptai-component="stat-card" data-ptai-layout="stacked" data-ptai-density="normal" data-ptai-trend="absent"><span class="tag" data-review-id="rl-node-27">已完成</span><h3 data-review-id="rl-node-28" data-ptai-slot="title">已完成任务</h3><div class="value" data-review-id="rl-node-29" data-ptai-slot="value">63</div></div>
-      </div>
-      <div class="main-grid" data-review-id="rl-node-30">
-        <section class="section annotatable" data-label="任务列表区域" data-type="Section" data-review-id="rl-node-31">
-          <div class="section-head" data-review-id="rl-node-32"><div data-review-id="rl-node-33"><h2 data-review-id="rl-node-34">当前任务</h2><p data-review-id="rl-node-35">查看任务状态并继续执行未完成事项。</p></div><button class="btn annotatable" data-label="筛选按钮" data-type="Button" data-review-id="rl-node-36" data-ptai-contract="demo" data-ptai-component="button" data-ptai-appearance="tertiary" data-ptai-size="md" data-ptai-density="normal">筛选</button></div>
-          <div class="task-list" data-review-id="rl-node-37">
-            <div class="task-item annotatable" data-label="品牌海报任务" data-type="Task Item" data-review-id="rl-node-38"><div class="task-meta" data-review-id="rl-node-39"><div class="task-icon" data-review-id="rl-node-40">A</div><div data-review-id="rl-node-41"><h4 data-review-id="rl-node-42">品牌海报视觉修订</h4><p data-review-id="rl-node-43">截止到今天 17:30 · 最近更新 5 分钟前</p></div></div><span class="badge orange" data-review-id="rl-node-44">澄清中</span></div>
-            <div class="task-item annotatable" data-label="适老化报告任务" data-type="Task Item" data-review-id="rl-node-45"><div class="task-meta" data-review-id="rl-node-46"><div class="task-icon" data-review-id="rl-node-47">B</div><div data-review-id="rl-node-48"><h4 data-review-id="rl-node-49">适老化路径风险报告</h4><p data-review-id="rl-node-50">截止到明天 09:00 · 最近更新 16 分钟前</p></div></div><span class="badge" data-review-id="rl-node-51">进行中</span></div>
-            <div class="task-item annotatable" data-label="招聘日报任务" data-type="Task Item" data-review-id="rl-node-52"><div class="task-meta" data-review-id="rl-node-53"><div class="task-icon" data-review-id="rl-node-54">C</div><div data-review-id="rl-node-55"><h4 data-review-id="rl-node-56">招聘信息日报推送</h4><p data-review-id="rl-node-57">每天 08:00 自动推送 · 最近更新 1 小时前</p></div></div><span class="badge green" data-review-id="rl-node-58">已完成</span></div>
-          </div>
-        </section>
-        <section class="section annotatable" data-label="快速创建场景区域" data-type="Form Section" data-review-id="rl-node-59">
-          <div class="section-head" data-review-id="rl-node-60"><div data-review-id="rl-node-61"><h2 data-review-id="rl-node-62">快速创建场景</h2><p data-review-id="rl-node-63">用一段描述创建企业内部 AI 场景。</p></div></div>
-          <div class="form-grid" data-review-id="rl-node-64">
-            <div class="field annotatable" data-label="场景名称输入框" data-type="Input" data-review-id="rl-node-65"><label data-review-id="rl-node-66">场景名称</label><input value="设计审阅助手"  data-review-id="rl-node-67" data-ptai-contract="demo" data-ptai-component="text-input" data-ptai-size="md" data-ptai-appearance="outline" data-ptai-affix="none"/></div>
-            <div class="field annotatable" data-label="场景类型下拉框" data-type="Select" data-review-id="rl-node-68"><label data-review-id="rl-node-69" id="demo-select-label" for="demo-scene-type">场景类型</label><div class="select-with-icon"><select data-review-id="rl-node-70" data-ptai-contract="demo" data-ptai-component="select" data-ptai-size="md" data-ptai-appearance="native" data-ptai-editable="no" aria-labelledby="demo-select-label" id="demo-scene-type"><option data-review-id="rl-node-71">产品设计</option><option data-review-id="rl-node-72">运营</option><option data-review-id="rl-node-73">分析</option></select><svg class="select-arrow" viewBox="0 0 16 16" data-target-kind="icon" data-ptai-slot="icon" data-label="下拉箭头" aria-hidden="true" focusable="false"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
-            <div class="field annotatable" data-label="场景描述输入框" data-type="Textarea" data-review-id="rl-node-74"><label data-review-id="rl-node-75">场景描述</label><textarea data-review-id="rl-node-76">用户可以在当前 HTML 原型上直接批注，并将精确修改意见回传给 ChatGPT 或 Codex。</textarea></div>
-            <div class="actions annotatable" data-label="快速创建表单操作区" data-type="Form Actions" data-review-id="rl-node-77"><button class="btn primary annotatable" data-label="提交创建按钮" data-type="Button" data-review-id="rl-node-78" data-ptai-contract="demo" data-ptai-component="button" data-ptai-appearance="primary" data-ptai-size="md" data-ptai-density="normal">提交创建</button><button class="btn annotatable" data-label="保存草稿按钮" data-type="Button" data-review-id="rl-node-79" data-ptai-contract="demo" data-ptai-component="button" data-ptai-appearance="tertiary" data-ptai-size="md" data-ptai-density="normal">保存草稿</button></div>
-          </div>
-        </section>
-      </div>
-    </main>
+<div class="page-wrap" id="pageWrap">
+<main class="page" id="demoPage" data-label="订单概览" data-type="Page" data-review-id="rl-node-1">
+<header class="sh-nav"><div class="sh-logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><g stroke="#f15c24" stroke-width="4.5" fill="none" transform="rotate(-35 16 16)"><ellipse cx="12" cy="16" rx="8" ry="12"/><ellipse cx="20" cy="16" rx="8" ry="12"/></g></svg>ORBI<small>演示店铺</small></div><div class="sh-date"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" data-target-kind="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v16H4zM4 10h16M8 3v4m8-4v4"/></svg><span>最近 14 天</span><span>06/01 – 06/14</span></div></header>
+<div class="sh-content">
+<div class="sh-line sh-top annotatable" data-label="订单概览" data-type="Header Region" data-review-id="rl-node-2">
+<h1>订单概览</h1><div class="actions annotatable" data-label="右上角操作区" data-type="Action Group" data-review-id="rl-node-6"><button type="button" class="btn tertiary annotatable" data-label="导入订单" data-type="Button" data-review-id="rl-node-7" data-ptai-contract="demo" data-ptai-component="button" data-ptai-appearance="tertiary" data-ptai-size="md" data-ptai-density="normal"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" data-target-kind="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5"/></svg>导入订单</button><button type="button" class="btn secondary annotatable" data-label="导出订单" data-type="Button" data-review-id="rl-node-11" data-ptai-contract="demo" data-ptai-component="button" data-ptai-appearance="secondary" data-ptai-size="md" data-ptai-density="normal"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" data-target-kind="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v5h16v-5M12 15V3m-5 5 5-5 5 5"/></svg>导出订单</button><button type="button" class="btn primary annotatable" data-label="新建订单" data-type="Button" data-review-id="rl-node-12" data-ptai-contract="demo" data-ptai-component="button" data-ptai-appearance="primary" data-ptai-size="md" data-ptai-density="normal"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" data-target-kind="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg>新建订单</button></div></div>
+<div class="stats annotatable" data-label="订单统计" data-type="Metric Group" data-review-id="rl-node-13"><div class="card annotatable" data-label="总订单" data-type="Metric Card" data-review-id="rl-node-14" data-ptai-contract="demo" data-ptai-component="stat-card" data-ptai-layout="stacked" data-ptai-density="normal" data-ptai-trend="absent">
+<h3 data-ptai-slot="title"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" data-target-kind="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-3.5-2-3.5 2-3.5-2L5 21zM9 8h6m-6 5h4"/></svg><span>总订单</span></h3>
+<div class="sh-line"><div class="value" data-ptai-slot="value">1,280</div><svg class="sh-mini" viewBox="0 0 82 32" aria-hidden="true"><defs><linearGradient id="sh-s0" x2="0" y2="1"><stop stop-color="#e45622" stop-opacity=".22"/><stop offset="1" stop-color="#e45622" stop-opacity="0"/></linearGradient></defs><polygon points="0,28 9,24 18,25 27,14 36,20 45,15 54,17 63,7 72,9 82,2 82,32 0,32" fill="url(#sh-s0)"/><polyline points="0,28 9,24 18,25 27,14 36,20 45,15 54,17 63,7 72,9 82,2" fill="none" stroke="#e45622" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+<div class="card annotatable" data-label="待发货" data-type="Metric Card" data-review-id="rl-node-18" data-ptai-contract="demo" data-ptai-component="stat-card" data-ptai-layout="stacked" data-ptai-density="normal" data-ptai-trend="absent">
+<h3 data-ptai-slot="title"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" data-target-kind="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></svg><span>待发货</span></h3>
+<div class="sh-line"><div class="value" data-ptai-slot="value">168</div><svg class="sh-mini" viewBox="0 0 82 32" aria-hidden="true"><defs><linearGradient id="sh-s1" x2="0" y2="1"><stop stop-color="#d99224" stop-opacity=".22"/><stop offset="1" stop-color="#d99224" stop-opacity="0"/></linearGradient></defs><polygon points="0,8 9,11 18,5 27,14 36,10 45,21 54,16 63,24 72,19 82,25 82,32 0,32" fill="url(#sh-s1)"/><polyline points="0,8 9,11 18,5 27,14 36,10 45,21 54,16 63,24 72,19 82,25" fill="none" stroke="#d99224" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+<div class="card annotatable" data-label="运输中" data-type="Metric Card" data-review-id="rl-node-22" data-ptai-contract="demo" data-ptai-component="stat-card" data-ptai-layout="stacked" data-ptai-density="normal" data-ptai-trend="absent">
+<h3 data-ptai-slot="title"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" data-target-kind="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18H2V5h13v13H9m6-10h4l3 5v5h-1m-4 0h-2m0-5h7M9 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0m12 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg><span>运输中</span></h3>
+<div class="sh-line"><div class="value" data-ptai-slot="value">276</div><svg class="sh-mini" viewBox="0 0 82 32" aria-hidden="true"><defs><linearGradient id="sh-s2" x2="0" y2="1"><stop stop-color="#487ad1" stop-opacity=".22"/><stop offset="1" stop-color="#487ad1" stop-opacity="0"/></linearGradient></defs><polygon points="0,22 9,15 18,20 27,11 36,10 45,15 54,9 63,15 72,12 82,5 82,32 0,32" fill="url(#sh-s2)"/><polyline points="0,22 9,15 18,20 27,11 36,10 45,15 54,9 63,15 72,12 82,5" fill="none" stroke="#487ad1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+<div class="card annotatable" data-label="已送达" data-type="Metric Card" data-review-id="rl-node-26" data-ptai-contract="demo" data-ptai-component="stat-card" data-ptai-layout="stacked" data-ptai-density="normal" data-ptai-trend="absent">
+<h3 data-ptai-slot="title"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" data-target-kind="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0M8 12l3 3 5-6"/></svg><span>已送达</span></h3>
+<div class="sh-line"><div class="value" data-ptai-slot="value">836</div><svg class="sh-mini" viewBox="0 0 82 32" aria-hidden="true"><defs><linearGradient id="sh-s3" x2="0" y2="1"><stop stop-color="#128565" stop-opacity=".22"/><stop offset="1" stop-color="#128565" stop-opacity="0"/></linearGradient></defs><polygon points="0,27 9,20 18,23 27,18 36,12 45,21 54,14 63,11 72,12 82,4 82,32 0,32" fill="url(#sh-s3)"/><polyline points="0,27 9,20 18,23 27,18 36,12 45,21 54,14 63,11 72,12 82,4" fill="none" stroke="#128565" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></div>
+<div class="sh-graphs">
+<section class="sh-box annotatable" data-label="销售额" data-type="Section"><div class="sh-line"><h2>销售额</h2><div class="sh-row sh-muted"><svg width="24" height="8" aria-hidden="true"><path d="M0 4H24" stroke="#9ca2a5" stroke-width="2" stroke-dasharray="5 3"/></svg><span>上期</span></div></div>
+<div class="sh-amount"><strong>¥129,000</strong><span class="sh-gain">↗ 18.3%</span></div><div class="sh-plot"><div class="sh-y sh-axis"><span>16k</span><span>12k</span><span>8k</span><span>4k</span><span>0</span></div>
+<svg viewBox="0 0 520 128" width="100%" height="100%" preserveAspectRatio="none" aria-hidden="true" style="overflow:visible;display:block"><defs><linearGradient id="sh-fill" x2="0" y2="1"><stop stop-color="#fb6a28" stop-opacity=".26"/><stop offset="1" stop-color="#fb6a28" stop-opacity=".01"/></linearGradient></defs>
+<path d="M0 0h520 M0 32h520 M0 64h520 M0 96h520 M0 128h520" stroke="#e2e3df" stroke-dasharray="3 4"/>
+<path d="M0,89.6 C19,89.6 21,67.2 40,67.2 C59,67.2 61,82.4 80,82.4 C99,82.4 101,59.2 120,59.2 C139,59.2 141,64 160,64 C179,64 181,46.400000000000006 200,46.400000000000006 C219,46.400000000000006 221,60.8 240,60.8 C259,60.8 261,75.2 280,75.2 C299,75.2 301,52 320,52 C339,52 341,25.599999999999994 360,25.599999999999994 C379,25.599999999999994 381,40 400,40 C419,40 421,54.400000000000006 440,54.400000000000006 C459,54.400000000000006 461,30.400000000000006 480,30.400000000000006 C499,30.400000000000006 501,12.799999999999997 520,12.799999999999997 L520 128H0Z" fill="url(#sh-fill)"/><path d="M0,103.2 C19,103.2 21,84 40,84 C59,84 61,90.4 80,90.4 C99,90.4 101,73.6 120,73.6 C139,73.6 141,77.6 160,77.6 C179,77.6 181,63.2 200,63.2 C219,63.2 221,51.2 240,51.2 C259,51.2 261,63.2 280,63.2 C299,63.2 301,68.8 320,68.8 C339,68.8 341,52.8 360,52.8 C379,52.8 381,56.8 400,56.8 C419,56.8 421,45.599999999999994 440,45.599999999999994 C459,45.599999999999994 461,43.2 480,43.2 C499,43.2 501,46.400000000000006 520,46.400000000000006" stroke="#a7abad" stroke-dasharray="5 5" fill="none" vector-effect="non-scaling-stroke" stroke-width="1.7"/>
+<path d="M0,89.6 C19,89.6 21,67.2 40,67.2 C59,67.2 61,82.4 80,82.4 C99,82.4 101,59.2 120,59.2 C139,59.2 141,64 160,64 C179,64 181,46.400000000000006 200,46.400000000000006 C219,46.400000000000006 221,60.8 240,60.8 C259,60.8 261,75.2 280,75.2 C299,75.2 301,52 320,52 C339,52 341,25.599999999999994 360,25.599999999999994 C379,25.599999999999994 381,40 400,40 C419,40 421,54.400000000000006 440,54.400000000000006 C459,54.400000000000006 461,30.400000000000006 480,30.400000000000006 C499,30.400000000000006 501,12.799999999999997 520,12.799999999999997" stroke="#f15a23" stroke-width="2.8" stroke-linecap="round" fill="none" vector-effect="non-scaling-stroke"/></svg></div><div class="sh-x sh-axis"><span>06/01</span><span>06/04</span><span>06/08</span><span>06/11</span><span>06/14</span></div></section>
+<section class="sh-box annotatable" data-label="订单来源" data-type="Section"><h2>订单来源</h2><div class="sh-mix"><div class="sh-pie"><b>1,280</b></div><div class="sh-key">
+<div class="sh-line"><span class="sh-row"><i style="background:#ef602b"></i><span>线上商店</span></span><b>60%</b></div><div class="sh-line"><span class="sh-row"><i style="background:#303638"></i><span>零售门店</span></span><b>30%</b></div><div class="sh-line"><span class="sh-row"><i style="background:#d1d1cb"></i><span>其他</span></span><b>10%</b></div></div></div></section>
+</div>
+<section class="sh-box sh-orders annotatable" data-label="最新订单" data-type="Section"><div class="sh-line"><h2>最新订单</h2><button type="button" class="btn tertiary annotatable" data-label="筛选" data-type="Button" data-review-id="rl-node-36" data-ptai-contract="demo" data-ptai-component="button" data-ptai-appearance="tertiary" data-ptai-size="md" data-ptai-density="normal"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" data-target-kind="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4m4 0h10M7 5h4v4H7zM3 17h10m4 0h4m-8-2h4v4h-4z"/></svg>筛选</button></div>
+<table class="sh-table"><thead><tr><th scope="col">商品</th><th scope="col">订单号</th><th scope="col">渠道</th><th scope="col">下单日期</th><th scope="col">金额</th><th scope="col">状态</th></tr></thead><tbody><tr class="annotatable" data-type="Table Row" data-label="弧光台灯"><td><div class="sh-row sh-item"><svg viewBox="0 0 64 64" aria-hidden="true" style="background:#f6e8d9"><defs><linearGradient id="g0"><stop stop-color="#ff863e"/><stop offset="1" stop-color="#b3330d"/></linearGradient></defs><ellipse cx="34" cy="52" rx="20" ry="2" fill="#292217" opacity=".12"/><path fill="url(#g0)" d="M30 25h4v23h-4zM12 31a20 20 0 0 1 40 0zM19 51q0-5 13-5t13 5z"/><ellipse cx="32" cy="31" rx="20" ry="2" fill="#9d320a"/></svg><span>弧光台灯</span></div></td><td>#OR-8042</td><td>线上商店</td><td>06/14</td><td>¥359.00</td><td><span class="sh-pill" style="--status:#995402;--tint:#fff3db">待发货</span></td></tr>
+<tr class="annotatable" data-type="Table Row" data-label="榉木椅"><td><div class="sh-row sh-item"><svg viewBox="0 0 64 64" aria-hidden="true" style="background:#e9e6de"><defs><linearGradient id="g1"><stop stop-color="#b7814f"/><stop offset="1" stop-color="#613319"/></linearGradient></defs><ellipse cx="34" cy="52" rx="20" ry="2" fill="#292217" opacity=".12"/><path stroke="#714428" stroke-width="3" d="M18 52l4-23-1-13m25 36-4-23 1-13M28 35l-2 13m12-13 2 13"/><path fill="url(#g1)" d="M15 14q17-6 34 0v10q-17-5-34 0zM16 37l5-8h22l5 8v3H16z"/></svg><span>榉木椅</span></div></td><td>#OR-8041</td><td>零售门店</td><td>06/14</td><td>¥689.00</td><td><span class="sh-pill" style="--status:#365fbb;--tint:#eaf1ff">运输中</span></td></tr>
+<tr class="annotatable" data-type="Table Row" data-label="陶瓷杯"><td><div class="sh-row sh-item"><svg viewBox="0 0 64 64" aria-hidden="true" style="background:#e0e8ef"><defs><linearGradient id="g2"><stop stop-color="#7891b8"/><stop offset="1" stop-color="#233c5a"/></linearGradient></defs><ellipse cx="34" cy="52" rx="20" ry="2" fill="#292217" opacity=".12"/><circle cx="44" cy="33" r="9" stroke="#334966" stroke-width="5" fill="none"/><path fill="url(#g2)" d="M13 20h31l-1 20q-1 11-14 11T14 40z"/><ellipse cx="28.5" cy="20" rx="15" ry="3" fill="#263955" stroke="#7388a5" stroke-width="1.4"/></svg><span>陶瓷杯</span></div></td><td>#OR-8040</td><td>线上商店</td><td>06/13</td><td>¥89.00</td><td><span class="sh-pill" style="--status:#176c55;--tint:#e3f5ee">已送达</span></td></tr>
+<tr class="annotatable" data-type="Table Row" data-label="折纸吊灯"><td><div class="sh-row sh-item"><svg viewBox="0 0 64 64" aria-hidden="true" style="background:#ede5d8"><defs><linearGradient id="g3"><stop stop-color="#fffef5"/><stop offset="1" stop-color="#b2996f"/></linearGradient></defs><ellipse cx="34" cy="52" rx="20" ry="2" fill="#292217" opacity=".12"/><path d="M32 0v15" stroke="#4e463c" stroke-width="2"/><path d="M26 14h12l17 25-10 6H19L9 39z" fill="url(#g3)"/><path stroke="#a08d66" stroke-width="1" fill="none" d="M27 15l-8 30m12-30-2 30m5-30 3 30m0-30 8 30"/></svg><span>折纸吊灯</span></div></td><td>#OR-8039</td><td>其他</td><td>06/13</td><td>¥429.00</td><td><span class="sh-pill" style="--status:#995402;--tint:#fff3db">待发货</span></td></tr>
+<tr class="annotatable" data-type="Table Row" data-label="磨砂花瓶"><td><div class="sh-row sh-item"><svg viewBox="0 0 64 64" aria-hidden="true" style="background:#e6ebdf"><defs><linearGradient id="g4"><stop stop-color="#9aa988"/><stop offset="1" stop-color="#34462c"/></linearGradient></defs><ellipse cx="34" cy="52" rx="20" ry="2" fill="#292217" opacity=".12"/><path d="M26 10h12v14q20 24 0 28H26Q6 48 26 24Z" fill="url(#g4)"/></svg><span>磨砂花瓶</span></div></td><td>#OR-8038</td><td>线上商店</td><td>06/13</td><td>¥159.00</td><td><span class="sh-pill" style="--status:#365fbb;--tint:#eaf1ff">运输中</span></td></tr></tbody></table>
+</section></div>
+</main>
   </div>
 </section>
 </div><script>
@@ -2100,9 +2188,9 @@ const listSizeObserver=new ResizeObserver(updateToolbarOverflow);listSizeObserve
 // Viewport adapter: the host page is never reparented, resized, or assigned tool classes.
 const viewport={classList:document.createElement('div').classList,getBoundingClientRect:()=>({left:0,top:0,right:innerWidth,bottom:innerHeight,width:innerWidth,height:innerHeight}),addEventListener(type,handler,opts){(type==='pointermove'?window:document).addEventListener(type,e=>{const origin=e.composedPath()[0];if(origin===host||origin?.getRootNode()===shadow)return;if(origin instanceof Element&&!registry.isPageTarget(origin))return;handler(e)},opts)}};
 const sourceMap={},embedded=null;
-const KEY='reviewlayer:v1:'+location.href.split('#')[0],DRAFT=KEY+':draft';
+const KEY='reviewlayer:store-demo:v1:'+location.href.split('#')[0],DRAFT=KEY+':draft';
 const projectId=location.protocol==='file:'?'file:'+location.pathname:location.origin;
-const projectPrefix='point-to-ai:project:v1:'+encodeURIComponent(projectId)+':';
+const projectPrefix='point-to-ai:store-demo:v1:'+encodeURIComponent(projectId)+':';
 const opinionPrefix=projectPrefix+'opinion:';
 const storageArea=globalThis.chrome?.storage?.local||null,storageCache=new Map();
 const projectRows=new Map(),earlyProjectChanges=[];
@@ -2878,7 +2966,7 @@ window.addEventListener('pageshow',async event=>{
   receiveProjectRows(entries);
  }catch{toast('暂时无法同步本机修改意见')}
 });
-const legacyPrefix='reviewlayer:v1:';
+const legacyPrefix='reviewlayer:store-demo:v1:';
 function legacyPage(key){
  if(!key.startsWith(legacyPrefix)||key.endsWith(':draft'))return null;
  try{
@@ -3822,40 +3910,35 @@ syncHostModalLayer();boot();
 (() => {
  'use strict';
  const codes=['en','zh-TW','ja','ko','de','fr','es','pt-BR'];
- const hostRows=`场景工作台|Scene Workbench|場景工作台|シーン作業台|시나리오 작업대|Szenenbereich|Espace scénarios|Panel de escenarios|Painel de cenários
- 创建场景、查看任务进度，并在一个页面中完成 AI 工作流配置。|Create scenes, track tasks, and set up AI workflows in one place.|建立場景、追蹤任務並設定 AI 流程。|シーン作成、タスク確認、AI 設定を一か所で。|시나리오 생성, 작업 확인, AI 흐름 설정을 한곳에서.|Szenen erstellen, Aufgaben prüfen und KI-Abläufe einrichten.|Créez des scénarios, suivez les tâches et configurez l’IA.|Crea escenarios, revisa tareas y configura flujos de IA.|Crie cenários, acompanhe tarefas e configure fluxos de IA.
- 创建场景|Create scene|建立場景|シーン作成|시나리오 생성|Szene erstellen|Créer un scénario|Crear escenario|Criar cenário
- 定时任务|Scheduled tasks|排程任務|予定タスク|예약 작업|Geplante Aufgaben|Tâches planifiées|Tareas programadas|Tarefas agendadas
- 场景维护|Manage scenes|管理場景|シーン管理|시나리오 관리|Szenen verwalten|Gérer les scénarios|Gestionar escenarios|Gerenciar cenários
- 全部任务|All tasks|所有任務|全タスク|전체 작업|Alle Aufgaben|Toutes les tâches|Todas las tareas|Todas as tarefas
- 当前总数|Current total|目前總數|現在の合計|현재 합계|Aktuelle Anzahl|Total actuel|Total actual|Total atual
- 进行中|In progress|進行中|進行中|진행 중|In Bearbeitung|En cours|En curso|Em andamento
- 运行中任务|Active tasks|執行中任務|実行中タスク|실행 중 작업|Aktive Aufgaben|Tâches actives|Tareas activas|Tarefas ativas
- 澄清中|Needs clarification|待釐清|確認待ち|확인 필요|Klärung nötig|À préciser|Por aclarar|A esclarecer
- 等待补充|Awaiting details|等待補充|詳細待ち|추가 정보 대기|Details fehlen|Détails attendus|Faltan datos|Aguardando detalhes
- 已完成|Done|已完成|完了|완료|Erledigt|Terminé|Completado|Concluído
- 已完成任务|Completed tasks|已完成任務|完了タスク|완료된 작업|Erledigte Aufgaben|Tâches terminées|Tareas completadas|Tarefas concluídas
- 当前任务|Current tasks|目前任務|現在のタスク|현재 작업|Aktuelle Aufgaben|Tâches actuelles|Tareas actuales|Tarefas atuais
- 查看任务状态并继续执行未完成事项。|Review task status and continue pending work.|查看任務狀態並繼續待辦事項。|タスクの状態を確認し、作業を続けます。|작업 상태를 확인하고 남은 일을 계속하세요.|Status prüfen und offene Aufgaben fortsetzen.|Consultez l’état et reprenez les tâches en attente.|Consulta el estado y continúa las tareas pendientes.|Veja o status e continue as tarefas pendentes.
- 筛选|Filter|篩選|絞り込み|필터|Filtern|Filtrer|Filtrar|Filtrar
- 品牌海报视觉修订|Brand poster revision|品牌海報視覺修訂|ブランドポスター修正|브랜드 포스터 수정|Markenplakat überarbeiten|Réviser l’affiche de marque|Revisar póster de marca|Revisar cartaz da marca
- 适老化路径风险报告|Accessibility risk report|無障礙路徑風險報告|アクセシビリティリスク報告|접근성 위험 보고서|Bericht zu Barrierefreiheitsrisiken|Rapport sur les risques d’accessibilité|Informe de riesgos de accesibilidad|Relatório de riscos de acessibilidade
- 招聘信息日报推送|Daily hiring update|每日招募資訊推播|求人情報の日次配信|채용 정보 일일 발송|Tägliche Jobübersicht|Bilan quotidien du recrutement|Resumen diario de empleo|Resumo diário de vagas
- 截止到今天 17:30 · 最近更新 5 分钟前|Due today 17:30 · Updated 5 min ago|今日 17:30 截止 · 5 分鐘前更新|本日 17:30 期限 · 5 分前に更新|오늘 17:30 마감 · 5분 전 업데이트|Heute 17:30 fällig · vor 5 Min. aktualisiert|À rendre aujourd’hui 17 h 30 · modifié il y a 5 min|Vence hoy 17:30 · actualizado hace 5 min|Prazo hoje 17h30 · atualizado há 5 min
- 截止到明天 09:00 · 最近更新 16 分钟前|Due tomorrow 09:00 · Updated 16 min ago|明日 09:00 截止 · 16 分鐘前更新|明日 09:00 期限 · 16 分前に更新|내일 09:00 마감 · 16분 전 업데이트|Morgen 09:00 fällig · vor 16 Min. aktualisiert|À rendre demain 9 h · modifié il y a 16 min|Vence mañana 09:00 · actualizado hace 16 min|Prazo amanhã 9h · atualizado há 16 min
- 每天 08:00 自动推送 · 最近更新 1 小时前|Sent daily 08:00 · Updated 1 h ago|每天 08:00 推播 · 1 小時前更新|毎日 08:00 配信 · 1 時間前に更新|매일 08:00 발송 · 1시간 전 업데이트|Täglich 08:00 · vor 1 Std. aktualisiert|Envoi quotidien à 8 h · modifié il y a 1 h|Envío diario 08:00 · actualizado hace 1 h|Envio diário às 8h · atualizado há 1 h
- 快速创建场景|Quick scene setup|快速建立場景|シーンをすばやく作成|시나리오 빠른 생성|Schnellstart|Créer un scénario|Crear escenario rápido|Criar cenário rápido
- 用一段描述创建企业内部 AI 场景。|Describe an internal AI workflow to create it.|描述內部 AI 流程即可建立場景。|社内 AI の流れを説明して作成します。|내부 AI 흐름을 설명해 생성하세요.|Internen KI-Ablauf kurz beschreiben.|Décrivez un flux IA interne pour le créer.|Describe un flujo de IA interno para crearlo.|Descreva um fluxo de IA interno para criá-lo.
- 场景名称|Scene name|場景名稱|シーン名|시나리오 이름|Szenenname|Nom du scénario|Nombre del escenario|Nome do cenário
- 设计审阅助手|Design review assistant|設計審閱助手|デザイン確認アシスタント|디자인 검토 도우미|Designprüfer|Assistant de revue design|Asistente de revisión|Assistente de revisão
- 场景类型|Scene type|場景類型|シーン種別|시나리오 유형|Szenentyp|Type de scénario|Tipo de escenario|Tipo de cenário
- 产品设计|Product design|產品設計|製品設計|제품 디자인|Produktdesign|Design produit|Diseño de producto|Design de produto
- 运营|Operations|營運|運用|운영|Betrieb|Opérations|Operaciones|Operações
- 分析|Analytics|分析|分析|분석|Analyse|Analyse|Análisis|Análise
- 场景描述|Description|場景描述|説明|설명|Beschreibung|Description|Descripción|Descrição
- 用户可以在当前 HTML 原型上直接批注，并将精确修改意见回传给 ChatGPT 或 Codex。|Users can annotate this HTML and send precise feedback to ChatGPT or Codex.|可在此 HTML 上標註，再將精確意見傳給 ChatGPT 或 Codex。|この HTML に注釈し、変更内容を ChatGPT または Codex に送れます。|이 HTML에 주석을 달고 정확한 변경 의견을 ChatGPT나 Codex에 보낼 수 있습니다.|Dieses HTML kommentieren und genaue Änderungen an ChatGPT oder Codex senden.|Anote este HTML y envíe cambios precisos a ChatGPT o Codex.|Anota este HTML y envía cambios precisos a ChatGPT o Codex.|Anote este HTML e envie mudanças exatas ao ChatGPT ou Codex.
- 提交创建|Create|建立|作成|생성|Erstellen|Créer|Crear|Criar
- 保存草稿|Save draft|儲存草稿|下書き保存|초안 저장|Entwurf speichern|Enregistrer le brouillon|Guardar borrador|Salvar rascunho`;
+ const hostRows=`订单概览|Order overview|訂單概覽|注文概要|주문 개요|Bestellübersicht|Vue des commandes|Resumen de pedidos|Visão dos pedidos
+演示店铺|Demo store|示範商店|デモストア|데모 스토어|Demoshop|Boutique démo|Tienda demo|Loja demo
+最近 14 天|Last 14 days|最近 14 天|過去14日間|지난 14일|Letzte 14 Tage|14 derniers jours|Últimos 14 días|Últimos 14 dias
+导入订单|Import orders|匯入訂單|注文をインポート|주문 가져오기|Importieren|Importer|Importar|Importar
+导出订单|Export orders|匯出訂單|注文をエクスポート|주문 내보내기|Exportieren|Exporter|Exportar|Exportar
+新建订单|New order|新增訂單|新規注文|새 주문|Neue Bestellung|Nouvelle commande|Nuevo pedido|Novo pedido
+总订单|Total orders|總訂單|注文件数|전체 주문|Bestellungen|Commandes|Pedidos|Pedidos
+待发货|To ship|待出貨|出荷待ち|발송 대기|Ausstehend|À expédier|Por enviar|A enviar
+运输中|In transit|運送中|配送中|배송 중|Unterwegs|En transit|En tránsito|Em trânsito
+已送达|Delivered|已送達|配達済み|배송 완료|Zugestellt|Livrées|Entregados|Entregues
+销售额|Sales|銷售額|売上高|매출|Umsatz|Ventes|Ventas|Vendas
+上期|Previous period|上期|前期|이전 기간|Vorperiode|Période préc.|Periodo anterior|Período anterior
+订单来源|Orders by channel|訂單來源|販売チャネル|주문 채널|Vertriebskanäle|Canaux de vente|Canal de venta|Canais de venda
+线上商店|Online store|線上商店|オンライン|온라인 스토어|Onlineshop|Site web|Tienda web|Loja virtual
+零售门店|Retail|實體門市|実店舗|오프라인|Filiale|Magasin|Tienda física|Loja física
+其他|Other|其他|その他|기타|Sonstige|Autres|Otros|Outros
+最新订单|Recent orders|最新訂單|最近の注文|최근 주문|Letzte Bestellungen|Dernières commandes|Pedidos recientes|Pedidos recentes
+筛选|Filter|篩選|絞り込み|필터|Filter|Filtrer|Filtrar|Filtrar
+商品|Product|商品|商品|상품|Produkt|Produit|Producto|Produto
+订单号|Order ID|訂單號|注文番号|주문 번호|Bestellnr.|Commande|Pedido|Pedido
+渠道|Channel|通路|チャネル|채널|Kanal|Canal|Canal|Canal
+下单日期|Ordered|下單日期|注文日|주문일|Datum|Date|Fecha|Data
+金额|Amount|金額|金額|금액|Betrag|Montant|Importe|Valor
+状态|Status|狀態|ステータス|상태|Status|Statut|Estado|Status
+弧光台灯|Arc lamp|弧光檯燈|アークランプ|아크 조명|Bogenlampe|Lampe Arc|Lámpara Arco|Luminária Arco
+榉木椅|Beech chair|櫸木椅|ブナ材の椅子|너도밤나무 의자|Buchenstuhl|Chaise en hêtre|Silla de haya|Cadeira de faia
+陶瓷杯|Ceramic mug|陶瓷杯|マグカップ|도자기 컵|Keramikbecher|Mug en grès|Taza de cerámica|Caneca de cerâmica
+折纸吊灯|Fold pendant|摺紙吊燈|ペンダントライト|펜던트 조명|Faltleuchte|Suspension Pli|Lámpara Pliegue|Pendente Dobra
+磨砂花瓶|Frost vase|霧面花瓶|ガラスの花瓶|유리 꽃병|Glasvase|Vase givré|Jarrón de vidrio|Vaso fosco`;
  const dictionary=Object.fromEntries([...codes,'zh-CN'].map(c=>[c,new Map()]));
  for(const row of hostRows.split('\n')){
   const cells=row.trimStart().split('|');
@@ -3873,7 +3956,7 @@ syncHostModalLayer();boot();
   es:{Page:'Página','Header Region':'Encabezado','Action Group':'Acciones','Metric Group':'Métricas','Form Actions':'Acciones del formulario'},
   'pt-BR':{Page:'Página','Header Region':'Cabeçalho','Action Group':'Ações','Metric Group':'Indicadores','Form Actions':'Ações do formulário'}
  };
- const originalLabels=[...page.querySelectorAll('[data-label]')].map(element=>[element,element.getAttribute('data-label')]);
+ const originalLabels=[page,...page.querySelectorAll('[data-label]')].map(element=>[element,element.getAttribute('data-label')]);
  const textNodes=[],attributes=[],lastText=new WeakMap(),lastAttribute=new WeakMap();
  const walker=document.createTreeWalker(page,NodeFilter.SHOW_TEXT);
  while(walker.nextNode()){
@@ -3908,6 +3991,7 @@ syncHostModalLayer();boot();
 
 
  `;
+ style.textContent+='#pointAiLanguageBar{width:auto;gap:0;padding:3px 5px;border-radius:10px;border:1px solid #ddd;box-shadow:0 2px 10px #17171412}#pointAiLanguageBar .rl-locale-picker-label{display:none}#pointAiLanguage{padding:0 4px;height:32px;border:0;background:white;font-size:12px;width:108px}';
  shadow?.append(style);
  const toast=shadow?.querySelector('#rlToast');
  if(toast){
@@ -3919,7 +4003,7 @@ syncHostModalLayer();boot();
   document.documentElement.lang=code;
   for(const [node,original] of textNodes)if(node.isConnected){const current=node.nodeValue.trim(),last=lastText.get(node)??original;if(current!==last&&current!==original)continue;const value=dictionary[code].get(original);node.nodeValue=node.nodeValue.replace(current,value);lastText.set(node,value)}
   for(const [element,name,original] of attributes)if(element.isConnected){const current=name==='textarea-value'?element.value:element.getAttribute(name),last=lastAttribute.get(element)?.get(name)??original;if(current!==last&&current!==original)continue;if(element.tagName==='INPUT'&&name==='value'&&element.value!==last&&element.value!==original)continue;const value=dictionary[code].get(original);if(name==='textarea-value')element.value=value;else element.setAttribute(name,value);let values=lastAttribute.get(element);if(!values){values=new Map();lastAttribute.set(element,values)}values.set(name,value)}
-  for(const [element,original] of originalLabels)if(element.isConnected){const type=element.getAttribute('data-type');const label=code==='zh-CN'?original:(regionLabels[code]?.[type]||element.querySelector('h4,.tag,label,h2,h1')?.textContent.trim()||element.textContent.trim().slice(0,48)||original);element.setAttribute('data-label',label)}
+  for(const [element,original] of originalLabels)if(element.isConnected){const type=element.getAttribute('data-type');const label=code==='zh-CN'?original:(dictionary[code].get(original)||regionLabels[code]?.[type]||element.querySelector('h4,.tag,label,h2,h1')?.textContent.trim()||element.textContent.trim().slice(0,48)||original);element.setAttribute('data-label',label)}
   globalThis.ReviewLayerSession?.setLanguage(code);
   shadow?.querySelector('#note')?.setAttribute('placeholder',notePlaceholders[code]);
   shadow.querySelector('.rl-locale-picker-label').textContent='🌐 '+languageLabels[code]+' / Language';
@@ -6788,7 +6872,7 @@ window.PointToAIV054={auditSteps,getProfile,setProfile,gridLabel,valid,targets,s
 const KB=JSON.parse(document.getElementById('ptai54Knowledge').textContent), O=KB.componentOntology, families=new Map(O.components.map(c=>[c.id,c])), page=document.getElementById('demoPage'), session=window.ReviewLayerSession;
 const clone=x=>JSON.parse(JSON.stringify(x)), canonical=x=>x===null||typeof x!=='object'?JSON.stringify(x):Array.isArray(x)?'['+x.map(canonical).join(',')+']':'{'+Object.keys(x).sort().map(k=>JSON.stringify(k)+':'+canonical(x[k])).join(',')+'}';
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return (h>>>0).toString(16).padStart(8,'0')}
-const projectId=location.protocol==='file:'?'local-demo':location.origin, KEY='ptai-v055-identity:'+projectId;
+const projectId=location.protocol==='file:'?'local-demo':location.origin, KEY='ptai-v055-identity:store-demo:'+projectId;
 let registry={version:1,revision:1,trustMetadata:false,records:{},excluded:{}},storageOK=true;
 try{const old=JSON.parse(localStorage.getItem(KEY)||'null');if(old?.version===1)registry={...registry,...old}}catch{storageOK=false}
 const sessionNonce=globalThis.crypto?.randomUUID?.()||('session-'+Date.now()+'-'+Math.random().toString(36).slice(2));
@@ -13322,4 +13406,29 @@ void main() {
  else window.addEventListener('load',()=>requestAnimationFrame(()=>requestAnimationFrame(firstOpen)),{once:true});
 })();
 
-</script></body></html>
+</script><script>
+/* Reserve the space occupied by the review tools in the hosted example. */
+(() => {
+ const root=document.querySelector('reviewlayer-root')?.shadowRoot;
+ const sidebar=root?.querySelector('#side'), toolbar=root?.querySelector('#ptaiV026Rail');
+ const app=document.querySelector('.app');
+ if (!sidebar || !app) return;
+ let pending=0;
+ function fit(){
+   pending=0;
+   const side=sidebar.getBoundingClientRect(),rail=toolbar?.getBoundingClientRect();
+   const right=sidebar.classList.contains('sidebar-collapsed')||!side.width?0:Math.min(440,innerWidth-side.left+2);
+   const left=rail?.width && rail.left<96 ? Math.min(88,Math.ceil(rail.right)+4) : 0;
+   app.style.setProperty('--store-side',Math.max(0,Math.round(right))+'px');
+   app.style.setProperty('--store-rail',left+'px');
+ }
+ function schedule(){if(!pending)pending=requestAnimationFrame(fit)}
+ const sync=new MutationObserver(schedule);
+ for(const el of [sidebar,toolbar].filter(Boolean)){
+   sync.observe(el,{attributes:true,attributeFilter:['class','hidden','style']});
+   el.addEventListener('transitionend',schedule);
+ }
+ window.addEventListener('resize',schedule);schedule();
+})();
+</script>
+</body></html>
