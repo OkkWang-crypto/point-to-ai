@@ -1,0 +1,9 @@
+zh-CN|标注网页元素，框选审查样式差异，整理修改意见并复制给 AI，支持导出带标注的 HTML。|打开菜单
+en|Annotate web pages, check selected areas for style differences, copy edits for AI and export annotated HTML.|Open menu
+zh-TW|標註網頁元素，框選檢查樣式差異，整理修改意見並複製給 AI，支援匯出含標註的 HTML。|開啟選單
+ja|ページに注釈を付け、選択範囲のスタイルの差をチェック。AI 用の修正指示をコピーしたり、注釈付き HTML を保存できます。|メニューを開く
+ko|웹페이지에 의견을 남기고 선택 영역의 스타일 차이를 확인하세요. AI용 수정 지시문을 복사하거나 주석이 포함된 HTML을 내보낼 수 있습니다.|메뉴 열기
+de|Webseiten kommentieren, Stile im markierten Bereich prüfen, KI-Anweisungen kopieren und HTML mit Notizen exportieren.|Menü öffnen
+fr|Annotez une page, comparez les styles d’une zone, copiez vos consignes pour l’IA et exportez le HTML annoté.|Ouvrir le menu
+es|Anota páginas, revisa los estilos de un área, copia instrucciones para la IA y exporta el HTML con notas.|Abrir menú
+pt-BR|Anote páginas, confira os estilos de uma área, copie instruções para a IA e exporte o HTML anotado.|Abrir menu

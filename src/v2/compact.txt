@@ -1,0 +1,16 @@
+修改意见|Notes|修改意見|修正案|의견|Notizen|Notes|Notas|Notas
+设计审查|Review|設計審查|確認|검토|Prüfung|Revue|Revisar|Revisar
+整个页面|Page|整個頁面|ページ|페이지|Seite|Page|Página|Página
+当前选区|Selection|目前選區|選択範囲|선택 영역|Auswahl|Sélection|Selección|Seleção
+添加全局修改|Page note|全域意見|全体メモ|전체 의견|Seitennotiz|Note globale|Nota global|Nota geral
+采用推荐值|Use tips|採用建議|推奨値|추천값 적용|Vorschläge|Appliquer|Sugerencias|Sugestões
+添加到修改意见|Add|加入意見|追加|추가|Hinzufügen|Ajouter|Añadir|Adicionar
+更新修改意见|Update|更新意見|更新|갱신|Ändern|Modifier|Actualizar|Atualizar
+提交修改|Apply|提交|反映|적용|Anwenden|Valider|Aplicar|Aplicar
+图标尺寸|Icon size|圖示尺寸|アイコン|아이콘|Symbol|Icône|Icono|Ícone
+插图尺寸|Image size|插圖尺寸|画像|이미지|Bild|Image|Imagen|Imagem
+行列间距|Grid gap|行列間距|行・列|행·열|Gitterabstand|Écarts|Espaciado|Espaço
+上下内边距|Padding ↕|上下內距|内余白 ↕|안쪽 ↕|Innen ↕|Intérieur ↕|Interior ↕|Interna ↕
+左右内边距|Padding ↔|左右內距|内余白 ↔|안쪽 ↔|Innen ↔|Intérieur ↔|Interior ↔|Interna ↔
+上下外边距|Margin ↕|上下外距|外余白 ↕|바깥 ↕|Außen ↕|Extérieur ↕|Exterior ↕|Externa ↕
+左右外边距|Margin ↔|左右外距|外余白 ↔|바깥 ↔|Außen ↔|Extérieur ↔|Exterior ↔|Externa ↔

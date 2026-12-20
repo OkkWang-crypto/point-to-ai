@@ -1,0 +1,17 @@
+{
+  "name": "point-to-ai",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 src/v2/build.py",
+    "check": "node evals/check-standalone.mjs Point-to-AI-V2.0.html && python3 src/v2/verify.py",
+    "test": "node evals/v2/run.mjs",
+    "test:chrome:features": "node evals/v2/run.mjs functional edges ext hierarchy",
+    "test:chrome:performance": "node evals/v2/run.mjs performance",
+    "test:rules": "node evals/v2/run.mjs partition clipping rules guards mixed",
+    "test:ui": "node evals/v2/run.mjs tour regression languages journey optics optics-fallback standalone store"
+  },
+  "devDependencies": {
+    "playwright-core": "1.62.1"
+  }
+}

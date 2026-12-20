@@ -1,0 +1,9 @@
+{
+  "name": "journey",
+  "ok": true,
+  "inputs": {
+    "Point-to-AI-V2.0.html": "f43bbe2ffaa46be4ba88f6fd85e760553d13f68ac3c0523e0ce3d841fed0edee",
+    "Point-to-AI-V2.0-Chrome.zip": "942304727f0fcf43b994644cddd7950bb37baf07dc12a745bd4eed4d537477b3",
+    "Point-to-AI-V2.0-Chrome/content.js": "f43103a0543be88357677141003ffe20e2f0b7f684094c4e3855a61378851bfa"
+  }
+}

@@ -1,0 +1,62 @@
+/* Fit the original panel width. Full names are retained for screen readers. */
+#side #pt57Panel .p70cardTitle>span,
+#side #pt57Panel .p70cardValue{
+ white-space:normal;overflow-wrap:anywhere;min-width:0;text-overflow:clip;
+}
+#side #pt57Panel .p70cardValue{text-align:right}
+/* Keep all links and inputs in the DOM. Let Chrome defer layout and paint
+   for offscreen results of large reports and remember measured heights. */
+#side #pt57Panel[data-large-report] .p70cards>.p70card{
+ content-visibility:auto;contain-intrinsic-block-size:auto 77px;
+}
+#side #pt57Panel[data-large-report] .p70card:is(:focus-within,[data-split-open]){content-visibility:visible}
+#side #pt57Panel .p70cardValues{flex-shrink:1}
+#side #pt57Panel .p61summary b{min-width:0;overflow-wrap:anywhere}
+#side #pt57Panel .p70cardLocate .p70cardTitle{min-width:0}
+#side #pt57Panel .p70cardTitle>span:lang(zh){word-break:normal}
+#side #pt57Panel .p84reason,#side #pt57Panel .v85limits,
+#side #pt57Panel .p72manualField label,#side #pt57Panel .v85name,
+#side #reviewList .empty-intro,#side #reviewList .empty-step span,
+#side #reviewList .empty-description,#pt44Controls .pt44-rowTitle,
+#pt44Controls .pt44-choices button,#pt44IssueText,#pt46Adopt{
+ min-width:0;overflow-wrap:anywhere;white-space:normal;
+}
+#side #reviewList .empty-step strong{white-space:nowrap}
+#side #reviewList .empty-step:not(:lang(zh-CN)){height:auto;min-height:44px}
+#pt44Controls :is(.pt44-row,.pt44-choices){min-width:0;flex-wrap:wrap}
+#pt44Controls .pt44-rowTitle{flex-shrink:0}
+#composer.pt44-on #note.pt44-ghost::placeholder{white-space:pre-wrap;overflow-wrap:anywhere;text-overflow:clip}
+#pt44Controls button{max-width:100%}
+#side #pt57Panel .p67filters button{max-width:100%;height:auto;min-height:28px}
+#side #pt57Panel .foot button{min-width:0;overflow-wrap:anywhere;line-height:16px}
+#pt92Guide .g-body strong:not(:lang(zh)){white-space:normal}
+@container pt86 (max-width:355px){
+ #side #pt57Panel .p87heading{grid-template-columns:35px minmax(40px,max-content) minmax(0,1fr) 24px;grid-template-rows:minmax(32px,auto) minmax(24px,auto)}
+ #side #pt57Panel .p87heading .p70cardLocate{grid-row:1/3;grid-template-rows:subgrid;padding-block:0 4px}
+ #side #pt57Panel .p87heading .p70cardValues{grid-area:2/1/3/-1;max-width:100%;margin:0}
+ #side #pt57Panel [data-compound] .p87heading .p70cardValues{grid-column:3/-1}
+ #side #pt57Panel .p87heading .p70cardLocateAction{grid-row:1}
+ #side #pt57Panel .p87heading .p70cardDetails{grid-area:1/2/2/-2}
+ #side #pt57Panel .p87heading .p70diagram{grid-row:1}
+ #side>#pt57Panel .p87heading>.v85toggle{grid-row:2;grid-column:1/3;justify-self:start;margin:0 0 4px 6px}
+ #side #pt57Panel .p70cardTitle{font-size:13px;gap:4px}
+ #side #pt57Panel .p61summary{height:auto;flex-wrap:wrap;gap:4px}
+ #side #pt57Panel .v85partName{min-width:0;overflow-wrap:anywhere;white-space:normal}
+ #side #pt57Panel .v85name{white-space:normal;flex-basis:100%}
+ #side #pt57Panel .v85main,#side #pt57Panel .v85part{flex-wrap:wrap}
+ #side #pt57Panel .foot .p67recommend{font-size:12px;padding-inline:3px}
+ #side #pt57Panel .foot button{font-size:12px;white-space:normal;padding-inline:3px}
+ #side #pt57Panel .p62scope button{font-size:12px;padding-inline:1px}
+ #side #pt63Tabs button[data-tab]{padding:0 2px;gap:3px;font-size:13px}
+ #side #pt63Tabs #count{min-width:18px;padding:0 3px;font-size:12px}
+ #side #globalAdd{padding-inline:4px;gap:3px;white-space:normal;line-height:16px;font-size:13px}
+ #side #reviewList .empty-step{align-items:start}
+}
+@container pt86 (max-width:240px){
+ #side #pt57Panel .p62scope button,#side #pt57Panel .foot button{font-size:12px}
+ #side #pt57Panel .p61summary{font-size:12px}
+ #side #pt57Panel .p71choiceTag{min-width:54px}
+ #side #pt57Panel .v85part{row-gap:4px}
+ #side #pt57Panel .p67recommend::after{display:none}
+ #side #pt57Panel .v85toggle{max-width:78px}
+}

@@ -1,0 +1,38 @@
+name: "Review case · 审查样例"
+description: "A missed difference, an unexpected grouping or an intentional variant · 漏检、错误归组或合理差异"
+title: "[Review] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use fabricated data. Please remove private URLs, customer content, form values, credentials and attachments. 请使用合成数据，勿上传原始业务页面。"
+  - type: dropdown
+    id: category
+    attributes:
+      label: "What happened? · 问题类型"
+      options:
+        - "Missed difference · 漏检"
+        - "Incorrect grouping · 错误归组"
+        - "Intentional difference · 合理差异"
+        - "Preview or export · 预览或导出"
+        - "Activation or other · 启用或其他问题"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Minimal example and steps · 最小样例与步骤"
+      description: "Include your Chrome and extension versions, and whether you reviewed a selection or the full page. 请注明浏览器与插件版本、选区或整页。"
+    validations:
+      required: true
+  - type: textarea
+    id: expectation
+    attributes:
+      label: "What should change, and what should stay untouched? · 应改与不应改的内容"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "What did the tool suggest or export? · 实际建议或输出"
+    validations:
+      required: true

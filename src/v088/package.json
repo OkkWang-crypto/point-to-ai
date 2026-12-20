@@ -1,0 +1,15 @@
+{
+  "name": "point-to-ai-v088",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node bundle.mjs && python3 build.py"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Point to AI</title>
+ <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+ <main class="menu">
+  <header class="brand">
+   <img src="icons/icon-48.png" width="38" height="38" alt="">
+   <div><strong>Point to AI</strong><span id="brandCaption"></span></div>
+  </header>
+  <section class="power-section" aria-labelledby="powerHeading">
+   <strong id="powerHeading"></strong>
+   <button id="powerToggle" type="button" role="switch" aria-checked="false"><span class="switch-track"><span class="switch-thumb"></span></span><span class="sr-only" id="powerLabel"></span></button>
+  </section>
+  <fieldset class="language-section">
+   <legend id="languageHeading"></legend>
+   <label class="language-option"><input name="language" type="radio" value="en"><span class="option-text"><strong lang="en">English</strong></span><span class="radio-mark" aria-hidden="true"></span></label>
+   <label class="language-option"><input name="language" type="radio" value="zh-CN"><span class="option-text"><strong lang="zh-CN">简体中文</strong></span><span class="radio-mark" aria-hidden="true"></span></label>
+   <label class="language-option"><input name="language" type="radio" value="zh-TW"><span class="option-text"><strong lang="zh-TW">繁體中文</strong></span><span class="radio-mark" aria-hidden="true"></span></label>
+   <label class="language-option"><input name="language" type="radio" value="ja"><span class="option-text"><strong lang="ja">日本語</strong></span><span class="radio-mark" aria-hidden="true"></span></label>
+   <label class="language-option"><input name="language" type="radio" value="ko"><span class="option-text"><strong lang="ko">한국어</strong></span><span class="radio-mark" aria-hidden="true"></span></label>
+   <label class="language-option"><input name="language" type="radio" value="de"><span class="option-text"><strong lang="de">Deutsch</strong></span><span class="radio-mark" aria-hidden="true"></span></label>
+   <label class="language-option"><input name="language" type="radio" value="fr"><span class="option-text"><strong lang="fr">Français</strong></span><span class="radio-mark" aria-hidden="true"></span></label>
+   <label class="language-option"><input name="language" type="radio" value="es"><span class="option-text"><strong lang="es">Español</strong></span><span class="radio-mark" aria-hidden="true"></span></label>
+   <label class="language-option"><input name="language" type="radio" value="pt-BR"><span class="option-text"><strong lang="pt-BR">Português (Brasil)</strong></span><span class="radio-mark" aria-hidden="true"></span></label>
+  </fieldset>
+  <p id="statusMessage" role="status" aria-live="polite"></p>
+  <button id="fileSettings" type="button" hidden></button>
+ </main>
+ <script src="i18n.js"></script>
+ <script src="popup.js"></script>
+</body>
+</html>

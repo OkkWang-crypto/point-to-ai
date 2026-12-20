@@ -1,0 +1,239 @@
+# Source · English · Traditional Chinese · Japanese · Korean · German · French · Spanish · Brazilian Portuguese
+修改意见|Changes|修改意見|修正案|수정 의견|Änderungen|Modifications|Cambios|Alterações
+设计审查|Design review|設計審查|デザイン確認|디자인 검토|Designcheck|Revue design|Revisión|Revisão
+设计反馈|Feedback|設計回饋|フィードバック|디자인 의견|Feedback|Avis|Comentarios|Feedback
+整个页面|Full page|整個頁面|ページ全体|전체 페이지|Ganze Seite|Page entière|Toda la página|Página inteira
+当前选区|Selection|目前選區|選択範囲|선택 영역|Auswahl|Sélection|Selección|Seleção
+选择区域|Select area|選取區域|範囲を選択|영역 선택|Auswählen|Sélectionner|Seleccionar|Selecionar
+检查范围|Scope|檢查範圍|確認範囲|검토 범위|Bereich|Portée|Alcance|Escopo
+审查属性|Properties|審查屬性|確認項目|검토 속성|Merkmale|Propriétés|Propiedades|Propriedades
+审查结果|Results|審查結果|確認結果|검토 결과|Ergebnisse|Résultats|Resultados|Resultados
+审查|Review|審查|確認|검토|Prüfen|Vérifier|Revisar|Revisar
+立即审查|Review now|立即審查|今すぐ確認|지금 검토|Jetzt prüfen|Vérifier|Revisar|Revisar
+更多属性|More|更多屬性|その他|더 보기|Mehr|Plus|Más|Mais
+全部|All|全部|すべて|전체|Alle|Tout|Todo|Tudo
+尺寸|Size|尺寸|サイズ|크기|Größe|Taille|Tamaño|Tamanho
+间距|Gap|間距|間隔|간격|Abstand|Écart|Espacio|Espaço
+边距|Insets|邊距|余白|여백|Ränder|Marges|Márgenes|Margens
+圆角|Radius|圓角|角丸|모서리|Radius|Rayon|Radio|Raio
+填充|Fill|填色|塗り|채우기|Füllung|Fond|Fondo|Fundo
+边框|Border|邊框|枠線|테두리|Rahmen|Bordure|Borde|Borda
+阴影|Shadow|陰影|影|그림자|Schatten|Ombre|Sombra|Sombra
+字体|Font|字型|書体|글꼴|Schrift|Police|Fuente|Fonte
+字号|Font size|字級|文字サイズ|글자 크기|Schriftgrad|Corps|Tamaño de letra|Corpo
+行高|Line height|行高|行の高さ|행 높이|Zeilenhöhe|Interligne|Interlineado|Altura da linha
+字间距|Tracking|字距|字間|자간|Laufweite|Approche|Espaciado|Entreletra
+字重|Weight|字重|太さ|굵기|Stärke|Graisse|Grosor|Peso
+字色|Text color|字色|文字色|글자색|Textfarbe|Couleur|Color|Cor do texto
+背景色|Background|背景色|背景色|배경색|Hintergrund|Arrière-plan|Fondo|Fundo
+图标/图片|Icons & images|圖示與圖片|画像とアイコン|아이콘·이미지|Symbole & Bilder|Icônes et images|Iconos e imágenes|Ícones e imagens
+图标尺寸|Icon size|圖示尺寸|アイコンサイズ|아이콘 크기|Symbolgröße|Taille d’icône|Tamaño de icono|Tamanho do ícone
+插图尺寸|Image size|插圖尺寸|画像サイズ|이미지 크기|Bildgröße|Taille d’image|Tamaño de imagen|Tamanho da imagem
+图标|Icon|圖示|アイコン|아이콘|Symbol|Icône|Icono|Ícone
+图片|Image|圖片|画像|이미지|Bild|Image|Imagen|Imagem
+对齐|Alignment|對齊|整列|정렬|Ausrichtung|Alignement|Alineación|Alinhamento
+布局|Layout|版面|レイアウト|레이아웃|Layout|Mise en page|Diseño|Layout
+轮廓|Outline|輪廓|輪郭|윤곽|Kontur|Contour|Contorno|Contorno
+文字|Text|文字|文字|텍스트|Text|Texte|Texto|Texto
+最小高度|Min height|最小高度|最小の高さ|최소 높이|Mindesthöhe|Hauteur min.|Altura mín.|Altura mín.
+最小宽度|Min width|最小寬度|最小の幅|최소 너비|Mindestbreite|Largeur min.|Ancho mín.|Largura mín.
+最大高度|Max height|最大高度|最大の高さ|최대 높이|Maximalhöhe|Hauteur max.|Altura máx.|Altura máx.
+最大宽度|Max width|最大寬度|最大の幅|최대 너비|Maximalbreite|Largeur max.|Ancho máx.|Largura máx.
+宽度|Width|寬度|幅|너비|Breite|Largeur|Ancho|Largura
+高度|Height|高度|高さ|높이|Höhe|Hauteur|Alto|Altura
+宽|W|寬|幅|폭|B|L|An|L
+高|H|高|高|높이|H|H|Al|A
+内边距|Padding|內距|内余白|안쪽 여백|Innenabstand|Marge interne|Margen interno|Margem interna
+外边距|Margin|外距|外余白|바깥 여백|Außenabstand|Marge externe|Margen externo|Margem externa
+行列间距|Row & col gap|行列間距|行・列の間隔|행·열 간격|Zeilen & Spalten|Écarts|Filas y columnas|Linhas e colunas
+行间距|Row gap|列間距|行間隔|행 간격|Zeilenabstand|Écart de ligne|Entre filas|Entre linhas
+列间距|Col gap|欄間距|列間隔|열 간격|Spaltenabstand|Écart de colonne|Entre columnas|Entre colunas
+上|Top|上|上|위|Oben|Haut|Arriba|Topo
+下|Bottom|下|下|아래|Unten|Bas|Abajo|Base
+左|Left|左|左|왼쪽|Links|Gauche|Izq.|Esq.
+右|Right|右|右|오른쪽|Rechts|Droite|Der.|Dir.
+上下|Vertical|上下|上下|상하|Vertikal|Vertical|Vertical|Vertical
+左右|Horizontal|左右|左右|좌우|Horizontal|Horizontal|Horizontal|Horizontal
+左上|Top left|左上|左上|왼쪽 위|Oben links|Haut gauche|Sup. izq.|Sup. esq.
+右上|Top right|右上|右上|오른쪽 위|Oben rechts|Haut droit|Sup. der.|Sup. dir.
+左下|Bottom left|左下|左下|왼쪽 아래|Unten links|Bas gauche|Inf. izq.|Inf. esq.
+右下|Bottom right|右下|右下|오른쪽 아래|Unten rechts|Bas droit|Inf. der.|Inf. dir.
+上内边距|Top padding|上內距|内余白・上|위 안쪽|Innen oben|Int. haut|Interior sup.|Interna sup.
+下内边距|Bottom padding|下內距|内余白・下|아래 안쪽|Innen unten|Int. bas|Interior inf.|Interna inf.
+左内边距|Left padding|左內距|内余白・左|왼쪽 안쪽|Innen links|Int. gauche|Interior izq.|Interna esq.
+右内边距|Right padding|右內距|内余白・右|오른쪽 안쪽|Innen rechts|Int. droite|Interior der.|Interna dir.
+上下内边距|Vertical padding|上下內距|内余白・上下|상하 안쪽|Innen vert.|Int. vertical|Interior vert.|Interna vert.
+左右内边距|Side padding|左右內距|内余白・左右|좌우 안쪽|Innen horiz.|Int. horizontal|Interior horiz.|Interna horiz.
+上外边距|Top margin|上外距|外余白・上|위 바깥|Außen oben|Ext. haut|Exterior sup.|Externa sup.
+下外边距|Bottom margin|下外距|外余白・下|아래 바깥|Außen unten|Ext. bas|Exterior inf.|Externa inf.
+左外边距|Left margin|左外距|外余白・左|왼쪽 바깥|Außen links|Ext. gauche|Exterior izq.|Externa esq.
+右外边距|Right margin|右外距|外余白・右|오른쪽 바깥|Außen rechts|Ext. droite|Exterior der.|Externa dir.
+上下外边距|Vertical margin|上下外距|外余白・上下|상하 바깥|Außen vert.|Ext. vertical|Exterior vert.|Externa vert.
+左右外边距|Side margin|左右外距|外余白・左右|좌우 바깥|Außen horiz.|Ext. horizontal|Exterior horiz.|Externa horiz.
+分别调整|Split|分開調整|個別に調整|개별 조정|Einzeln|Détail|Desglosar|Separar
+收起调整|Collapse|收起調整|閉じる|접기|Zuklappen|Réduire|Contraer|Recolher
+收起|Close|收起|閉じる|접기|Zu|Fermer|Cerrar|Fechar
+混合|Mixed|混合|混在|혼합|Gemischt|Mixte|Mixto|Misto
+原值|Keep|原值|元の値|원래 값|Alt|Initial|Actual|Atual
+自定义|Custom|自訂|指定|직접|Wert|Autre|Otro|Outro
+当前|Current|目前|現在|현재|Aktuell|Actuel|Actual|Atual
+恢复原值|Restore original|還原原值|元に戻す|원래 값 복원|Zurücksetzen|Rétablir|Restaurar|Restaurar
+复原|Reset|還原|リセット|초기화|Reset|Annuler|Reiniciar|Redefinir
+采用推荐值|Use suggestions|採用建議值|推奨値を使う|추천값 적용|Vorschläge|Appliquer|Usar sugerencias|Usar sugestões
+添加到修改意见|Add to changes|加入修改意見|修正案に追加|의견에 추가|Hinzufügen|Ajouter|Añadir|Adicionar
+更新修改意见|Update changes|更新修改意見|修正案を更新|의견 업데이트|Aktualisieren|Mettre à jour|Actualizar|Atualizar
+提交修改|Apply edits|提交修改|変更を反映|변경 적용|Übernehmen|Valider|Aplicar|Aplicar
+系统推荐|Suggested|系統建議|推奨|추천|Empfohlen|Suggéré|Sugerido|Sugestão
+已添加|Added|已加入|追加済み|추가됨|Hinzugefügt|Ajouté|Añadido|Adicionado
+已提交|Applied|已提交|反映済み|적용됨|Übernommen|Validé|Aplicado|Aplicado
+已更新|Updated|已更新|更新済み|업데이트됨|Aktualisiert|Mis à jour|Actualizado|Atualizado
+已新增|Added|已新增|追加済み|추가됨|Neu|Ajouté|Añadido|Adicionado
+已撤销|Undone|已復原|元に戻しました|취소됨|Rückgängig|Annulé|Deshecho|Desfeito
+增加|Increase|增加|増やす|증가|Erhöhen|Augmenter|Aumentar|Aumentar
+减少|Decrease|減少|減らす|감소|Verringern|Réduire|Reducir|Diminuir
+定位|Locate|定位|位置を表示|위치 보기|Anzeigen|Localiser|Localizar|Localizar
+显示更多|Show more|顯示更多|もっと見る|더 보기|Mehr anzeigen|Afficher plus|Ver más|Ver mais
+重新检查|Run again|重新檢查|再確認|다시 검토|Erneut prüfen|Revérifier|Revisar de nuevo|Rever
+已检查，无问题|Passed|已檢查，無問題|問題なし|문제없음|In Ordnung|Conforme|Sin problemas|Sem problemas
+证据不足|Limited evidence|證據不足|根拠不足|근거 부족|Zu wenig Daten|Preuves limitées|Faltan datos|Poucos dados
+未检查|Not checked|未檢查|未確認|미검토|Ungeprüft|Non vérifié|Sin revisar|Não verificado
+不适用|N/A|不適用|対象外|해당 없음|Entfällt|Sans objet|No aplica|Não se aplica
+部分覆盖|Partial|部分涵蓋|一部のみ|일부|Teilweise|Partiel|Parcial|Parcial
+有未覆盖内容|Some items were skipped|部分項目未檢查|未確認の項目があります|일부 항목 제외|Einige Elemente übersprungen|Éléments ignorés|Hay elementos sin revisar|Há itens não verificados
+选择显示属性|Choose visible properties|選擇顯示屬性|表示項目を選択|표시 속성 선택|Sichtbare Merkmale wählen|Choisir les propriétés|Elegir propiedades|Escolher propriedades
+测量工具栏|Measure tools|測量工具列|計測ツール|측정 도구|Messwerkzeuge|Outils de mesure|Herramientas de medición|Ferramentas de medição
+恢复测量工具栏|Restore toolbar|還原測量工具列|ツールバーを戻す|도구 모음 복원|Leiste einblenden|Rétablir la barre|Mostrar barra|Restaurar barra
+拖动测量工具栏，双击完全收起|Drag to move, double-click to hide|拖曳移動，按兩下收起|ドラッグで移動、ダブルクリックで隠す|드래그로 이동, 두 번 눌러 숨기기|Ziehen zum Verschieben, Doppelklick zum Ausblenden|Glisser pour déplacer, double-clic pour masquer|Arrastra para mover, doble clic para ocultar|Arraste para mover, clique duas vezes para ocultar
+重新测量|Remeasure|重新測量|再計測|다시 측정|Neu messen|Mesurer à nouveau|Volver a medir|Medir de novo
+重新测量当前选区|Remeasure selection|重新測量選區|選択範囲を再計測|선택 영역 다시 측정|Auswahl neu messen|Remesurer la sélection|Medir selección|Medir seleção
+设计审查模式|Design review mode|設計審查模式|デザイン確認モード|디자인 검토 모드|Prüfmodus|Mode de revue|Modo de revisión|Modo de revisão
+设计审查模式已开启|Design review on|已開啟設計審查|デザイン確認オン|디자인 검토 켜짐|Designcheck aktiv|Revue activée|Revisión activada|Revisão ativada
+设计审查模式已关闭|Design review off|已關閉設計審查|デザイン確認オフ|디자인 검토 꺼짐|Designcheck aus|Revue désactivée|Revisión desactivada|Revisão desativada
+开启设计审查模式|Start design review|開啟設計審查|デザイン確認を開始|디자인 검토 시작|Designcheck starten|Activer la revue|Iniciar revisión|Iniciar revisão
+关闭设计审查模式|Stop design review|關閉設計審查|デザイン確認を終了|디자인 검토 종료|Designcheck beenden|Désactiver la revue|Cerrar revisión|Encerrar revisão
+添加意见|Add note|新增意見|メモを追加|의견 추가|Notiz hinzufügen|Ajouter une note|Añadir nota|Adicionar nota
+添加全局修改|Add page note|新增全域修改|ページ全体にメモ|전체 의견 추가|Seitennotiz|Note de page|Nota de página|Nota da página
+复制指令|Copy instructions|複製指令|指示をコピー|지시문 복사|Anweisung kopieren|Copier les consignes|Copiar instrucciones|Copiar instruções
+复制指令及下载图片文件包|Copy & save images|複製指令並下載圖片|指示と画像を保存|지시문 복사 및 이미지 저장|Kopieren & Bilder laden|Copier et télécharger|Copiar y bajar imágenes|Copiar e baixar imagens
+重新生成指令|Regenerate instructions|重新產生指令|指示を再生成|지시문 다시 생성|Anweisung neu erstellen|Régénérer les consignes|Regenerar instrucciones|Gerar instruções de novo
+我是你的 Vibe Coding 搭子|Meet your coding partner|你的 Vibe Coding 夥伴|コーディングの相棒|코딩 파트너|Dein Coding-Partner|Votre partenaire de code|Tu compañero de código|Seu parceiro de código
+尽管指出你的想法，我来补齐上下文～|Tell me what to change. I’ll add context.|說出想法，我來補齊背景資訊。|変更したい点を教えてください。|바꾸고 싶은 곳을 알려 주세요.|Sag mir, was du ändern willst.|Indiquez ce que vous souhaitez changer.|Dime qué quieres cambiar.|Diga o que deseja mudar.
+点一下|Pick|點一下|選ぶ|선택|Wählen|Cibler|Elegir|Escolher
+贴一条|Paste|貼一則|貼る|붙여넣기|Einfügen|Coller|Pegar|Colar
+查一遍|Review|查一遍|確認|검토|Prüfen|Vérifier|Revisar|Revisar
+选中网页元素，把想改的说出来|Pick an element and describe your edit.|選取元素，描述想改的地方|要素を選んで要望を記入|요소를 고르고 의견을 적으세요.|Element wählen und Änderung nennen.|Choisissez un élément et décrivez le changement.|Elige un elemento y describe el cambio.|Escolha um elemento e diga o que mudar.
+复制修改指令，交给AI照着改|Copy instructions to your AI chat.|複製修改指令交給 AI|指示を AI に貼り付け|지시문을 AI에 붙여 넣으세요.|Anweisung in den KI-Chat kopieren.|Copiez les consignes dans le chat IA.|Pega las instrucciones en el chat de IA.|Cole as instruções no chat da IA.
+扫描页面样式，差异一眼看明白|Scan for style differences.|掃描樣式，找出差異|スタイルの違いを確認|스타일 차이를 확인하세요.|Stilunterschiede finden.|Repérez les écarts de style.|Detecta diferencias de estilo.|Encontre diferenças de estilo.
+结果统计|{0} groups · {1} items|{0} 組，共 {1} 個|{0}組・{1}件|{0}그룹 · {1}개|{0} Gruppen · {1} Elemente|{0} groupes · {1} éléments|{0} grupos · {1} objetos|{0} grupos · {1} itens
+对象计数|Items · {0}|{0} 個物件|{0}件|요소 {0}개|Elemente · {0}|Éléments · {0}|Objetos · {0}|Itens · {0}
+指令计数|Instructions · {0}|已產生 {0} 條指令|指示 {0}件|지시문 {0}개|Anweisungen · {0}|Consignes · {0}|Instrucciones · {0}|Instruções · {0}
+行|Row|列|行|행|Zeile|Ligne|Fila|Linha
+列|Column|欄|列|열|Spalte|Colonne|Columna|Coluna
+精确属性|Fine-tune|精確屬性|詳細設定|세부 속성|Feineinstellung|Ajuster|Ajustar|Ajustar
+收起属性|Hide details|收起屬性|詳細を閉じる|속성 접기|Details ausblenden|Masquer|Ocultar|Ocultar
+清空全部修改意见|Clear all changes|清空全部修改意見|修正案をすべて削除|의견 모두 삭제|Alle löschen|Tout effacer|Borrar todo|Limpar tudo
+已清空修改意见|Changes cleared|已清空修改意見|修正案を削除しました|의견을 비웠어요|Änderungen gelöscht|Liste effacée|Cambios borrados|Alterações apagadas
+清除当前属性下尚未提交的调整|Reset pending edits for this property|還原此屬性未提交的調整|この項目の未確定の変更を戻す|이 속성의 미저장 변경 초기화|Offene Änderungen dieser Eigenschaft zurücksetzen|Annuler les choix en attente pour cette propriété|Deshacer ajustes pendientes de esta propiedad|Desfazer ajustes pendentes desta propriedade
+选中当前审查范围内可采用的推荐值|Select suggestions in this scope|選取目前範圍內的建議值|この範囲の推奨値を選択|이 영역의 추천값 선택|Vorschläge im Bereich wählen|Sélectionner les valeurs suggérées|Elegir sugerencias de esta área|Escolher sugestões desta área
+描述修改…|Describe the change…|描述修改…|変更内容を入力…|수정 사항 입력…|Änderung beschreiben…|Décrivez le changement…|Describe el cambio…|Descreva a alteração…
+保存修改意见|Save note|儲存意見|修正案を保存|의견 저장|Notiz speichern|Enregistrer la note|Guardar nota|Salvar nota
+当前范围未发现已验证问题|No confirmed issues here.|此範圍未發現已確認的問題。|確認された問題はありません。|확인된 문제가 없어요.|Keine bestätigten Probleme.|Aucun problème confirmé.|Sin problemas confirmados.|Nenhum problema confirmado.
+请先选择区域或组件|Select an area or component first.|請先選擇區域或元件。|範囲か要素を選んでください。|영역이나 요소를 선택하세요.|Bereich oder Element auswählen.|Sélectionnez une zone ou un élément.|Selecciona un área o componente.|Selecione uma área ou um componente.
+审查总进度|Review progress|審查進度|確認の進み具合|검토 진행률|Fortschritt|Progression|Progreso|Progresso
+取消审查|Cancel review|取消審查|確認を中止|검토 취소|Prüfung abbrechen|Annuler la revue|Cancelar revisión|Cancelar revisão
+已取消审查，可重新检查|Review canceled. Run again anytime.|審查已取消，可重新檢查。|確認を中止しました。再実行できます。|검토를 취소했어요. 다시 시작할 수 있어요.|Abgebrochen. Erneut prüfen ist möglich.|Revue annulée. Vous pouvez la relancer.|Revisión cancelada. Puedes repetirla.|Revisão cancelada. Você pode repetir.
+确定审查范围|Setting scope|確認審查範圍|範囲を確認中|범위 확인 중|Bereich bestimmen|Définition de la zone|Definiendo alcance|Definindo a área
+核对固定属性|Checking fixed values|核對固定屬性|固定値を確認中|고정 속성 확인 중|Feste Werte prüfen|Vérification des valeurs|Verificando valores|Conferindo valores
+整理可调整属性|Finding editable values|整理可調整屬性|編集項目を整理中|조정 항목 정리 중|Werte erfassen|Tri des propriétés|Buscando ajustes|Buscando ajustes
+整理审查结果|Preparing results|整理審查結果|結果を整理中|결과 정리 중|Ergebnisse ordnen|Préparation des résultats|Preparando resultados|Preparando resultados
+审查完成|Review complete|審查完成|確認完了|검토 완료|Prüfung beendet|Revue terminée|Revisión completa|Revisão concluída
+等待页面字体|Waiting for fonts|等待字型載入|フォント待機中|글꼴 대기 중|Schriften laden|Chargement des polices|Cargando fuentes|Carregando fontes
+页面或审查条件已变化，请重新检查|The page changed. Run the review again.|頁面已變更，請重新檢查。|ページが変わりました。再確認してください。|페이지가 바뀌었어요. 다시 검토하세요.|Seite geändert. Bitte erneut prüfen.|La page a changé. Relancez la revue.|La página cambió. Vuelve a revisarla.|A página mudou. Revise novamente.
+审查暂时未完成，请重新检查|Review incomplete. Try again.|審查尚未完成，請重試。|確認が完了しませんでした。再試行してください。|검토 미완료. 다시 시도하세요.|Prüfung unvollständig. Erneut versuchen.|Revue incomplète. Réessayez.|Revisión incompleta. Reintenta.|Revisão incompleta. Tente novamente.
+请输入符合当前规则的值|Enter a value allowed by this rule.|請輸入符合規則的值。|ルールに沿った値を入力してください。|규칙에 맞는 값을 입력하세요.|Zulässigen Wert eingeben.|Entrez une valeur autorisée.|Introduce un valor permitido.|Insira um valor permitido.
+与当前设计标准冲突|Conflicts with the design rules|與設計規範衝突|デザイン規則と競合します|디자인 규칙과 충돌|Konflikt mit Designregeln|Conflit avec les règles|Conflicto con las reglas|Conflito com as regras
+部分对象已无法定位|Some items moved. Check again.|部分物件位置已變，請重新檢查。|一部の要素を再確認してください。|일부 요소를 찾을 수 없어요.|Elemente verschoben. Erneut prüfen.|Certains éléments ont changé. Revérifiez.|Algunos elementos cambiaron. Revísalos.|Alguns itens mudaram. Confira de novo.
+草稿已保留|Draft kept|已保留草稿|下書きを保持しました|초안 유지|Entwurf behalten|Brouillon conservé|Borrador guardado|Rascunho mantido
+本机草稿保存失败，当前页面仍保留草稿|Draft only available on this page. Save before leaving.|草稿只留在本頁，離開前請儲存。|このページを離れる前に保存してください。|떠나기 전에 초안을 저장하세요.|Entwurf nur auf dieser Seite. Vor dem Verlassen speichern.|Brouillon sur cette page uniquement. Enregistrez avant de quitter.|Borrador solo en esta página. Guarda antes de salir.|Rascunho apenas nesta página. Salve antes de sair.
+项目令牌|Project token|專案權杖|プロジェクトトークン|프로젝트 토큰|Projekttoken|Jeton du projet|Token de proyecto|Token do projeto
+需人工核对|Check manually|需手動核對|手動確認|수동 확인|Manuell prüfen|À vérifier|Revisar a mano|Verificar
+主动调整|Manual edits|手動調整|手動調整|직접 조정|Manuell anpassen|Réglages manuels|Ajustes manuales|Ajustes manuais
+内部元素|Child elements|內部元素|子要素|하위 요소|Untere Elemente|Éléments enfants|Elementos internos|Itens internos
+尺寸限制|Size limits|尺寸限制|サイズ制限|크기 제한|Größenlimits|Limites de taille|Límites|Limites
+可信度|Confidence|可信度|信頼度|신뢰도|Sicherheit|Fiabilité|Confianza|Confiança
+同组|Peers|同組|同種|같은 그룹|Gruppe|Groupe|Grupo|Grupo
+取样|Sample|取樣|サンプル|표본|Stichprobe|Échantillon|Muestra|Amostra
+按钮|Button|按鈕|ボタン|버튼|Schaltfläche|Bouton|Botón|Botão
+卡片|Card|卡片|カード|카드|Karte|Carte|Tarjeta|Cartão
+标签|Tag|標籤|タグ|태그|Tag|Étiquette|Etiqueta|Etiqueta
+输入框|Input|輸入框|入力欄|입력란|Eingabe|Champ|Campo|Campo
+标题|Title|標題|タイトル|제목|Titel|Titre|Título|Título
+数值|Value|數值|値|값|Wert|Valeur|Valor|Valor
+说明|Details|說明|説明|설명|Details|Détails|Detalles|Detalhes
+外框|Frame|外框|枠|프레임|Rahmen|Cadre|Marco|Quadro
+装饰元素|Decoration|裝飾元素|装飾|장식|Dekoration|Décoration|Adorno|Decoração
+空间关系|Layout|空間關係|配置関係|배치 관계|Anordnung|Disposition|Distribución|Disposição
+边框色|Border color|邊框色|枠線の色|테두리 색|Rahmenfarbe|Couleur du bord|Color del borde|Cor da borda
+边框宽度|Border width|邊框寬度|枠線の幅|테두리 너비|Rahmenbreite|Largeur du bord|Ancho del borde|Largura da borda
+边框样式|Border style|邊框樣式|枠線の種類|테두리 스타일|Rahmenstil|Style du bord|Estilo del borde|Estilo da borda
+颜色|Color|顏色|色|색상|Farbe|Couleur|Color|Cor
+色值|Color value|色值|色の値|색상 값|Farbwert|Valeur|Valor|Valor
+选择颜色|Pick color|選擇顏色|色を選択|색상 선택|Farbe wählen|Choisir la couleur|Elegir color|Escolher cor
+输入十六进制颜色|Hex color|十六進位色碼|16進カラー|16진수 색상|Hex-Farbe|Couleur hex.|Color hex.|Cor hex.
+修改属性|Property|修改屬性|項目|속성|Attribut|Style|Estilo|Estilo
+修改对象|Target|修改對象|対象|대상|Ziel|Cible|Objeto|Alvo
+统一为|Set to|統一為|変更後|변경값|Wert|Valeur|Valor|Valor
+采用建议|Use suggestion|採用建議|提案を使う|제안 적용|Übernehmen|Appliquer|Usar sugerencia|Usar sugestão
+将检测生成的建议填入修改意见|Use this suggestion as your note|將建議填入修改意見|提案を修正案に挿入|제안을 의견으로 사용|Vorschlag in die Notiz übernehmen|Utiliser la suggestion comme note|Añadir sugerencia a la nota|Inserir sugestão na nota
+已填入|Inserted|已填入|入力済み|입력됨|Eingefügt|Inséré|Insertado|Inserido
+已填写|Written|已填寫|記入済み|작성됨|Ausgefüllt|Renseigné|Escrito|Preenchido
+已填入，点击保存意见即可提交|Save to confirm the suggestion.|儲存意見即可提交。|保存して確定してください。|저장해 확정하세요.|Zum Bestätigen speichern.|Enregistrez pour confirmer.|Guarda para confirmar.|Salve para confirmar.
+检查栅格|Grid|檢查格線|グリッド|그리드|Raster|Grille|Cuadrícula|Grade
+全部圆角|All corners|全部圓角|全ての角|모든 모서리|Alle Ecken|Tous les coins|Esquinas|Todos os cantos
+投影效果|Shadow|投影效果|影の効果|그림자|Schatten|Ombre|Sombra|Sombra
+组间水平|Across groups|群組水平|グループ間・横|그룹 간 가로|Horizontal|Horizontal|Horizontal|Horizontal
+组间垂直|Between rows|群組垂直|グループ間・縦|그룹 간 세로|Vertikal|Vertical|Vertical|Vertical
+组内间距|Inner gaps|組內間距|グループ内|그룹 내부|Innenabstand|Écarts internes|Espacio interno|Espaço interno
+无|None|無|なし|없음|Ohne|Aucune|Ninguna|Nenhuma
+轻|Soft|輕|弱|약함|Leicht|Légère|Suave|Suave
+中|Medium|中|中|보통|Mittel|Moyenne|Media|Média
+强|Strong|強|強|강함|Stark|Forte|Fuerte|Forte
+撤销试改|Undo preview|復原試改|試行を戻す|미리보기 취소|Vorschau zurück|Annuler l’essai|Deshacer prueba|Desfazer teste
+已删除|Deleted|已刪除|削除済み|삭제됨|Gelöscht|Supprimé|Eliminado|Excluído
+已撤销试改|Preview undone|已復原試改|試行を戻しました|미리보기 취소됨|Vorschau zurückgesetzt|Essai annulé|Prueba deshecha|Teste desfeito
+请先保存或关闭正在编辑的意见|Save or close the open note first.|請先儲存或關閉意見。|編集中のメモを保存または閉じてください。|먼저 의견을 저장하거나 닫으세요.|Offene Notiz zuerst speichern oder schließen.|Enregistrez ou fermez la note.|Guarda o cierra la nota.|Salve ou feche a nota.
+已复制|Copied|已複製|コピー済み|복사됨|Kopiert|Copié|Copiado|Copiado
+其他页面|Other page|其他頁面|別のページ|다른 페이지|Andere Seite|Autre page|Otra página|Outra página
+设计审查修改意见|Review edits|設計審查意見|確認した修正案|검토 의견|Prüfnotizen|Notes de revue|Cambios revisados|Alterações revisadas
+审查组件属性|Checking properties|檢查元件屬性|プロパティを確認中|속성 검사 중|Eigenschaften prüfen|Vérification des styles|Revisando estilos|Revisando estilos
+比对规范与样式来源|Comparing styles|比對樣式來源|基準と照合中|스타일 비교 중|Stile vergleichen|Comparaison des styles|Comparando estilos|Comparando estilos
+已有手动输入内容，清空后可以采用建议|Clear your note to use a suggestion.|請先清空內容再套用建議。|入力を消すと提案を使えます。|입력한 내용을 지우면 제안을 쓸 수 있습니다.|Erst die Notiz leeren.|Effacez la note pour utiliser la suggestion.|Borra la nota para usar la sugerencia.|Apague a nota para usar a sugestão.
+测量值不统一（待核实布局来源）|Different sizes. Check the layout.|量測值不一，請核對版面。|実測値が異なります。配置を確認してください。|측정값이 다릅니다. 레이아웃을 확인하세요.|Maße weichen ab. Layout prüfen.|Mesures différentes. Vérifiez la mise en page.|Medidas distintas. Revisa el diseño.|Medidas diferentes. Confira o layout.
+固定值统计|Checked {0} elements · {1} fixed-value issues|已檢查 {0} 個元素 · {1} 項固定值異常|{0} 件確認 · 固定値の問題 {1} 件|요소 {0}개 검사 · 고정값 문제 {1}개|{0} Elemente · {1} feste Werte prüfen|{0} éléments · {1} valeurs fixes à revoir|{0} elementos · {1} valores fijos a revisar|{0} elementos · {1} valores fixos a revisar
+建议前缀|Suggestion|建議|提案|제안|Vorschlag|Suggestion|Sugerencia|Sugestão
+仅改选中项|Apply only these changes to the selection. Keep other styles, responsive layout and behavior intact.|僅調整選取項目的以下屬性，保留其他樣式、響應式版面與互動。|選択範囲の次の属性だけを変更し、他のスタイル、レスポンシブ配置、動作を保ちます。|선택한 요소의 다음 속성만 변경하고 다른 스타일과 반응형 레이아웃, 동작은 유지하세요.|Nur die folgenden Werte der Auswahl ändern. Andere Stile, responsives Layout und Verhalten beibehalten.|Appliquer ces seuls changements à la sélection. Conserver les autres styles, la mise en page adaptative et les interactions.|Aplica solo estos cambios a la selección. Conserva los demás estilos, el diseño adaptable y el comportamiento.|Aplique só estas alterações à seleção. Preserve os demais estilos, o layout responsivo e o comportamento.
+栅格调整建议|Fix only confirmed fixed CSS values. Check shared rules before choosing a valid value. Keep responsive sizes and valid variants.|僅修正已確認的 CSS 固定值。選用合法值前先核對共用規則，保留響應式尺寸與合理變體。|CSS の固定値で確認できた問題だけ修正します。共有ルールを確認し、可変サイズと有効なバリエーションを維持します。|확인된 CSS 고정값만 수정하세요. 공통 규칙을 검토하고 반응형 크기와 유효한 변형을 유지하세요.|Nur bestätigte feste CSS-Werte korrigieren. Gemeinsame Regeln prüfen, flexible Größen und gültige Varianten beibehalten.|Corriger uniquement les valeurs CSS fixes confirmées. Vérifier les règles communes et préserver les tailles adaptatives et variantes valides.|Corrige solo valores CSS fijos confirmados. Verifica las reglas compartidas y conserva tamaños adaptables y variantes válidas.|Corrija só valores CSS fixos confirmados. Confira as regras compartilhadas e mantenha tamanhos responsivos e variantes válidas.
+未确认固定值问题|No fixed-value issue confirmed. Leave dynamic sizes unchanged. Unchecked items remain unverified.|未發現可確認的固定值問題。保留動態尺寸，未檢查項目仍待驗證。|固定値の問題は未確認です。可変サイズを保ち、未確認項目は保留にします。|확인된 고정값 문제가 없습니다. 동적 크기는 유지하고 미검사 항목은 보류하세요.|Keine belegte Abweichung bei festen Werten. Dynamische Größen beibehalten. Ungeprüfte Werte bleiben offen.|Aucun écart fixe confirmé. Conserver les tailles dynamiques. Les éléments non vérifiés restent à contrôler.|Sin errores fijos confirmados. Mantén tamaños dinámicos. Los elementos sin revisar siguen pendientes.|Sem problemas fixos confirmados. Mantenha os tamanhos dinâmicos. Os itens não verificados seguem pendentes.
+标签与输入框间距|Label-to-input gap|標籤與輸入框間距|ラベルと入力欄の間隔|라벨과 입력란 간격|Abstand Label zu Feld|Écart libellé–champ|Espacio etiqueta–campo|Espaço entre rótulo e campo
+组间水平间距|Horizontal sibling gap|同層水平間距|同階層の横間隔|같은 수준의 가로 간격|Horizontaler Abstand|Espacement horizontal|Espacio horizontal|Espaço horizontal
+组间垂直间距|Vertical sibling gap|同層垂直間距|同階層の縱間隔|같은 수준의 세로 간격|Vertikaler Abstand|Espacement vertical|Espacio vertical|Espaço vertical
+移除并重新选择|Select again|重新選取|選び直す|다시 선택|Neu auswählen|Resélectionner|Volver a elegir|Selecionar de novo
+移除图片|Remove image|移除圖片|画像を削除|이미지 삭제|Bild entfernen|Retirer l’image|Quitar imagen|Remover imagem
+图片无法读取或保存，请换一张图片重试|Can’t read or save this image. Try another.|無法讀取或儲存，請換一張圖片。|画像を開けません。別の画像を選んでください。|이미지를 읽거나 저장할 수 없습니다. 다른 이미지를 선택하세요.|Bild nicht lesbar. Anderes Bild wählen.|Image illisible. Essayez une autre image.|No se pudo leer la imagen. Prueba otra.|Não foi possível ler a imagem. Tente outra.
+图片超过 25MB，请缩小后重试|Use an image up to 25 MB.|圖片上限為 25 MB。|画像は 25 MB までです。|이미지 한도는 25MB입니다.|Bilder bis 25 MB.|Image de 25 Mo maximum.|Imagen de hasta 25 MB.|Imagem de até 25 MB.
+正在恢复修改意见，请稍后重试|Restoring notes. Try again shortly.|正在還原意見，請稍後再試。|復元中です。少しお待ちください。|의견을 복구 중입니다. 잠시 후 다시 시도하세요.|Notizen werden geladen.|Restauration en cours.|Recuperando notas.|Restaurando notas.
+本机保存失败，请保留当前页面并重试|Save failed. Keep this page open and retry.|儲存失敗，請勿關閉頁面並重試。|保存できません。ページを閉じずに再試行してください。|저장하지 못했습니다. 페이지를 닫지 말고 다시 시도하세요.|Speichern fehlgeschlagen. Seite offen lassen und erneut versuchen.|Échec de la sauvegarde. Gardez la page ouverte et réessayez.|No se guardó. Mantén la página abierta y reintenta.|Falha ao salvar. Mantenha a página aberta e tente de novo.
+识别组件与布局|Reading layout|辨識元件與版面|配置を確認中|레이아웃 분석 중|Layout prüfen|Analyse de la page|Analizando diseño|Analisando layout
+核对共享样式与变量|Checking shared styles|核對共用樣式與變數|共通スタイルを確認中|공통 스타일 확인 중|Gemeinsame Stile prüfen|Styles partagés|Revisando estilos comunes|Revisando estilos comuns
+容器裁切候选|Possible clipping|可能裁切|見切れの可能性|잘림 확인|Zuschnitt prüfen|Rognage possible|Posible recorte|Possível corte
+交互控件几何交叠候选|Possible overlap|控制項可能重疊|重なりの可能性|겹침 확인|Überlappung prüfen|Chevauchement possible|Posible solapamiento|Possível sobreposição
+近似对齐线候选|Check alignment|檢查對齊|整列を確認|정렬 확인|Ausrichtung prüfen|Vérifier l’alignement|Revisar alineación|Revisar alinhamento
+重复组件间距候选偏差|Check repeated gaps|重複元件間距差異|繰り返し間隔を確認|반복 간격 확인|Abstände prüfen|Vérifier les écarts|Revisar espacios|Revisar espaços
+组内外空间节奏候选|Check group spacing|檢查群組間距|グループ間隔を確認|그룹 간격 확인|Gruppenabstand prüfen|Espacement du groupe|Espacio entre grupos|Espaço entre grupos
+左对齐候选偏差|Check left edges|檢查左對齊|左揃えを確認|왼쪽 정렬 확인|Linke Kante prüfen|Bord gauche|Borde izquierdo|Borda esquerda
+右对齐候选偏差|Check right edges|檢查右對齊|右揃えを確認|오른쪽 정렬 확인|Rechte Kante prüfen|Bord droit|Borde derecho|Borda direita
+顶部对齐候选偏差|Check top edges|檢查頂部對齊|上揃えを確認|위쪽 정렬 확인|Oberkante prüfen|Bord supérieur|Borde superior|Borda superior
+垂直中心对齐候选偏差|Check vertical centers|檢查垂直居中|上下中央を確認|세로 중앙 확인|Vertikale Mitte|Centre vertical|Centro vertical|Centro vertical
+大尺寸控件|Large controls|大型控制項|大サイズ|큰 컨트롤|Groß|Grand format|Grande|Grande
+标准控件|Regular controls|標準控制項|標準サイズ|기본 컨트롤|Standard|Standard|Estándar|Padrão
+紧凑控件|Compact controls|緊湊控制項|小サイズ|작은 컨트롤|Kompakt|Compact|Compacto|Compacto

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+/Point-to-AI-V092.html -text
+/docs/index.html -text
+*.png binary
+*.gif binary

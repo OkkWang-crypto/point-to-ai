@@ -1,0 +1,41 @@
+{
+  "mode": "extension",
+  "chrome": "159.0.8154.108",
+  "sha256": "f43103a0543be88357677141003ffe20e2f0b7f684094c4e3855a61378851bfa",
+  "rows": [
+    {
+      "name": "multi",
+      "pass": true,
+      "evidence": {
+        "ops": [
+          [
+            "#cta3",
+            "padding-bottom",
+            "8px",
+            "page"
+          ],
+          [
+            "#cta3",
+            "padding-top",
+            "8px",
+            "page"
+          ],
+          [
+            "#cta4",
+            "padding-bottom",
+            "8px",
+            "page"
+          ],
+          [
+            "#cta4",
+            "padding-top",
+            "8px",
+            "page"
+          ]
+        ],
+        "wrapperPadding": "0px"
+      }
+    }
+  ],
+  "errors": []
+}
